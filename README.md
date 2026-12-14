@@ -6,12 +6,31 @@ This is an extended project of the original repository
 [eliranwong/LXX-Rahlfs-1935](https://github.com/eliranwong/LXX-Rahlfs-1935).
 The original project has already done a lot of amazing work — far beyond just
 providing the base text: it offers the Greek Old Testament (Septuagint) text
-according to Rahlfs' 1935 revised edition together with numerous features and
-integrations built around it. This extended project brings that work further:
-it integrates new corrections, enhancements and additional features, built for
-**academic studies** and for use with the
-[AccordBible](https://accordbible.org) project
-([GitHub](https://github.com/accordbible)).
+according to Rahlfs' 1935 revised edition, together with numerous features and
+integrations built around it, including:
+
+- word lists of the LXX (Rahlfs 1935) in unicode characters (accented,
+  unaccented &amp; koine)
+- integration of data from the
+  [Open Scriptures Septuagint Project](https://github.com/openscriptures/GreekResources),
+  including Strong's numbers
+- corrections on morphology from
+  [James Tauber's work](https://github.com/jtauber/greek-inflexion), with short
+  descriptions of morphology codes generated for the whole text
+- datasets on [SBL](https://www.sbl-site.org) transliteration, modern Greek
+  pronunciation and English gloss for the whole text
+- differences between LXX and KJV versifications
+- an LXX analytical lexicon compiled from all data in that repository
+- bridging lexeme data between the Septuagint (LXX-Rahlfs-1935) and the Greek
+  New Testament (SBLGNT)
+- end-users files for use in bible software(s) / application(s)
+- CCAT data related with ETCBC data on the Hebrew bible, and a sqlite database
+
+This extended project brings that work further: it integrates new corrections,
+enhancements and additional features, built for **academic studies** and for
+use with the [AccordBible](https://accordbible.org) project
+([GitHub](https://github.com/accordbible)). The fruits of these projects are
+integrated at [app.biblemate.ai](https://app.biblemate.ai).
 
 ## New datasets coming soon 🚧
 
@@ -33,7 +52,28 @@ check back for updates, or watch/star this repository to get notified.
 
 ---
 
-## A derivative work based on CCAT data
+## License of the base project
+
+The base project [LXX-Rahlfs-1935](https://github.com/eliranwong/LXX-Rahlfs-1935)
+is released under the following license, which applies to the datasets in this
+extended project as well:
+
+<span property="dct:title">LXX-Rahlfs-1935</span> (a Dataset) by
+[Copyright 2017 Eliran Wong](https://github.com/eliranwong/LXX-Rahlfs-1935) is
+licensed under a
+[Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License](http://creativecommons.org/licenses/by-nc-sa/4.0/).
+Based on a work at
+[http://ccat.sas.upenn.edu/gopher/text/religion/biblical/lxxmorph/](http://ccat.sas.upenn.edu/gopher/text/religion/biblical/lxxmorph/).
+Permissions beyond the scope of this license may be available at
+[https://github.com/eliranwong/LXX-Rahlfs-1935](https://github.com/eliranwong/LXX-Rahlfs-1935).
+
+**AccordBible compatibility:** the
+[AccordBible](https://accordbible.org) project
+([GitHub](https://github.com/accordbible)), for which this extended project is
+built, is definitely free and non-commercial — consistent with the
+Attribution-NonCommercial-ShareAlike licensing above.
+
+---
 
 ## A derivative work based on CCAT data
 
