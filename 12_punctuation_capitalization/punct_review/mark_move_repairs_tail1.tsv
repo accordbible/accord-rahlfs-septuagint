@@ -1,0 +1,679 @@
+Book	Chapter	Verse	WordID	Stream	PunctWBefore	PunctXBefore	PunctXAfter	Action	ChangeClass
+1	1	25	549	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+1	2	23	1222	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+1	3	15	1623	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+1	4	4	1920	main	.	.	.	clear-placed (existing final kept)	dot-english-corroborated
+1	4	15	2159	main	.	.	.	clear-placed (existing final kept)	dot-english-corroborated
+1	6	9	3065	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+1	8	11	4129	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+1	10	32	5423	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+1	16	14	8053	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+1	17	12	8332	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+1	18	5	8772	main	.	.	.	clear-placed (existing final kept)	dot-english-corroborated
+1	18	9	8850	main	;	;	;	clear-placed (existing final kept)	question-english-corroborated
+1	18	15	8966	main	.	.	.	clear-placed (existing final kept)	dot-english-corroborated
+1	19	2	9379	main	.	.	.	clear-placed (existing final kept)	dot-english-corroborated
+1	19	3	9400	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+1	21	10	10811	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+1	21	23	11132	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+1	24	27	12907	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+1	24	33	13062	main	.	.	.	clear-placed (existing final kept)	dot-english-corroborated
+1	24	65	13787	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+1	26	24	14983	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+1	27	36	15977	main	.	.	.	clear-placed (existing final kept)	dot-english-corroborated
+1	29	13	17077	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+1	29	31	17394	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+1	30	1	17520	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+1	30	30	18075	main	.	.	.	clear-placed (existing final kept)	dot-english-corroborated
+1	31	1	18437	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+1	31	16	18784	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+1	31	19	18842	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+1	31	28	19005	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+1	31	44	19452	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+1	33	13	20623	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+1	35	4	21600	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+1	35	20	21936	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+1	37	9	22940	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+1	37	21	23182	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+1	38	6	23611	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+1	38	11	23722	main	.	.	.	clear-placed (existing final kept)	dot-english-corroborated
+1	38	18	23911	main	.	.	.	clear-placed (existing final kept)	dot-english-corroborated
+1	39	6	24345	main	.	.	.	clear-placed (existing final kept)	dot-english-corroborated
+1	39	23	24752	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+1	40	11	24965	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+1	40	13	25013	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+1	40	20	25190	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+1	42	24	26815	main	.	.	.	clear-placed (existing final kept)	dot-english-corroborated
+1	42	28	26914	main	.	.	.	clear-placed (existing final kept)	dot-english-corroborated
+1	42	35	27077	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+1	43	12	27448	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+1	43	31	27889	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+1	43	33	27942	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+1	44	13	28250	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+1	46	8	29529	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+1	46	29	29895	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+1	47	3	30078	main	;	;	;	clear-placed (existing final kept)	question-english-corroborated
+1	47	30	30847	main	.	.	.	clear-placed (existing final kept)	dot-english-corroborated
+1	48	22	31426	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+1	50	7	32128	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+1	50	14	32311	main	.	.	.	clear-placed (existing final kept)	dot-english-corroborated
+1	50	21	32439	main	.	.	.	clear-placed (existing final kept)	dot-english-corroborated
+2	4	2	34133	main	;	;	;	clear-placed (existing final kept)	question-english-corroborated
+2	4	15	34463	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+2	8	19	37085	main	.	.	.	clear-placed (existing final kept)	dot-english-corroborated
+2	10	7	38342	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+2	10	8	38366	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+2	10	26	38801	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+2	12	11	39335	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+2	12	15	39447	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+2	12	19	39557	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+2	13	9	40408	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+2	18	3	43247	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+2	20	2	44370	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+2	20	10	44503	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+2	21	22	45238	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+2	23	16	46366	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+2	23	19	46440	main	.	.	.	clear-placed (existing final kept)	dot-english-corroborated
+2	23	25	46634	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+2	23	27	46671	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+2	25	29	47677	main	.	.	.	clear-placed (existing final kept)	dot-english-corroborated
+2	27	3	48705	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+2	28	37	49741	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+2	28	41	49827	main	.	.	.	clear-placed (existing final kept)	dot-english-corroborated
+2	30	3	51007	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+2	32	15	52367	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+2	33	23	53362	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+2	34	26	53953	main	.	.	.	clear-placed (existing final kept)	dot-english-corroborated
+2	38	12	56053	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+2	38	23	56281	main	.	.	.	clear-placed (existing final kept)	dot-english-corroborated
+3	2	3	57855	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+3	2	10	57975	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+3	2	16	58092	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+3	8	9	61412	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+3	9	7	62317	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+3	11	34	63843	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+3	13	39	65317	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+3	14	19	66329	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+3	14	22	66404	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+3	15	19	67607	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+3	15	27	67824	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+3	16	16	68387	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+3	16	21	68549	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+3	16	24	68626	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+3	16	31	68816	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+3	17	11	69207	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+3	20	5	70690	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+3	21	15	71475	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+3	22	16	71992	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+3	23	32	72943	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+3	25	16	73931	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+3	25	17	73949	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+3	25	30	74243	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+3	25	36	74378	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+3	25	45	74549	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+3	26	4	74848	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+4	2	3	77501	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+4	2	10	77597	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+4	2	25	77813	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+4	4	49	80008	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+4	7	87	82599	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+4	8	22	83116	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+4	10	14	83959	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+4	10	18	84011	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+4	10	22	84062	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+4	10	25	84105	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+4	11	16	84649	main	.	.	.	clear-placed (existing final kept)	dot-english-corroborated
+4	12	1	85146	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+4	12	6	85238	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+4	13	26	85798	main	.	.	.	clear-placed (existing final kept)	dot-english-corroborated
+4	14	9	86163	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+4	14	28	86610	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+4	14	30	86654	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+4	16	15	88054	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+4	17	17	88825	main	.	.	.	clear-placed (existing final kept)	dot-english-corroborated
+4	17	21	88923	main	.	.	.	clear-placed (existing final kept)	dot-english-corroborated
+4	17	24	88989	main	.	.	.	clear-placed (existing final kept)	dot-english-corroborated
+4	17	25	89016	main	.	.	.	clear-placed (existing final kept)	dot-english-corroborated
+4	18	15	89458	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+4	18	23	89666	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+4	19	12	90125	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+4	20	8	90575	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+4	20	17	90786	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+4	20	19	90842	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+4	21	22	91493	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+4	21	34	91756	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+4	22	7	91959	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+4	22	31	92506	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+4	24	11	93542	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+4	24	14	93607	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+4	25	8	93968	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+4	26	54	94906	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+4	27	22	95606	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+4	30	3	96990	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+4	31	6	97464	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+4	33	55	100020	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+5	2	31	103193	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+5	2	34	103260	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+5	3	2	103389	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+5	3	3	103424	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+5	5	1	105318	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+5	5	14	105543	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+5	7	6	106740	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+5	7	24	107237	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+5	9	5	107922	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+5	10	9	108793	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+5	12	18	110429	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+5	12	31	110779	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+5	13	17	111239	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+5	14	1	111318	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+5	15	14	112248	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+5	15	19	112381	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+5	16	1	112484	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+5	17	8	113237	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+5	20	3	114661	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+5	21	12	115371	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+5	21	20	115583	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+5	23	14	116554	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+5	24	4	116947	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+5	27	16	118676	main	.	.	.	clear-placed (existing final kept)	dot-english-corroborated
+5	27	23	118777	main	.	.	.	clear-placed (existing final kept)	dot-english-corroborated
+5	28	36	119699	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+5	28	52	120037	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+5	28	66	120472	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+5	31	16	122273	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+5	31	26	122584	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+5	32	21	123069	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+5	33	3	123760	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+5	33	29	124245	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+6	5	5	126644	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+6	5	13	126842	main	.	.	.	clear-placed (existing final kept)	dot-english-corroborated
+6	10	5	129806	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+6	10	6	129836	main	!	·	!	moved onto next word (pause superseded)	exclaim-english-corroborated
+6	10	13	130044	main	.	.	.	clear-placed (existing final kept)	dot-english-corroborated
+6	11	23	131330	main	.	.	.	clear-placed (existing final kept)	dot-english-corroborated
+6	16	5	133761	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+6	16	7	133813	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+6	17	4	134047	main	.	.	.	clear-placed (existing final kept)	dot-english-corroborated
+6	17	10	134183	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+6	19	6	135019	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+6	19	10	135097	main	.	.	.	clear-placed (existing final kept)	dot-english-corroborated
+6	21	31	136527	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+6	21	32	136562	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+6	21	35	136614	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+6	21	37	136665	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+6	21	39	136708	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+6	23	2	137996	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+7	1	3	140539	main	.	.	.	clear-placed (existing final kept)	dot-english-corroborated
+7	3	22	142515	main	.	.	.	clear-placed (existing final kept)	dot-english-corroborated
+7	3	28	142663	main	.	.	.	clear-placed (existing final kept)	dot-english-corroborated
+7	5	14	143625	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+7	5	31	143920	main	.	.	.	clear-placed (existing final kept)	dot-english-corroborated
+7	7	7	145210	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+7	8	6	145901	main	.	;	;	clear-placed (existing final kept)	dot-english-corroborated
+7	9	15	146899	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+7	9	48	147708	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+7	11	35	149158	main	!	·	!	moved onto next word (pause superseded)	exclaim-english-corroborated
+7	13	11	149929	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+7	13	18	150091	main	;	;	;	clear-placed (existing final kept)	question-english-corroborated
+7	13	21	150175	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+7	14	6	150436	main	.	.	.	clear-placed (existing final kept)	dot-english-corroborated
+7	16	18	151907	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+7	17	10	152581	main	.	.	.	clear-placed (existing final kept)	dot-english-corroborated
+7	18	26	153293	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+7	19	9	153697	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+7	20	23	154833	main	.	;	;	clear-placed (existing final kept)	dot-english-corroborated
+7	1	3	156120	alternate	.	.	.	clear-placed (existing final kept)	dot-english-corroborated
+7	3	22	158070	alternate	.	.	.	clear-placed (existing final kept)	dot-english-corroborated
+7	3	28	158204	alternate	.	.	.	clear-placed (existing final kept)	dot-english-corroborated
+7	5	14	159176	alternate	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+7	5	31	159504	alternate	.	.	.	clear-placed (existing final kept)	dot-english-corroborated
+7	7	7	160821	alternate	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+7	9	15	162541	alternate	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+7	9	48	163373	alternate	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+7	11	35	164875	alternate	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+7	13	10	165643	alternate	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+7	13	18	165824	alternate	;	;	;	clear-placed (existing final kept)	question-english-corroborated
+7	13	21	165907	alternate	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+7	14	6	166172	alternate	.	.	.	clear-placed (existing final kept)	dot-english-corroborated
+7	15	6	166746	alternate	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+7	16	21	167787	alternate	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+7	18	26	169178	alternate	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+7	19	9	169587	alternate	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+7	19	19	169896	alternate	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+7	19	24	170046	alternate	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+8	1	15	172353	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+8	2	2	172566	main	.	.	.	clear-placed (existing final kept)	dot-english-corroborated
+8	4	6	173699	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+8	4	8	173759	main	.	.	.	clear-placed (existing final kept)	dot-english-corroborated
+9	1	18	174513	main	.	.	.	clear-placed (existing final kept)	dot-english-corroborated
+9	1	23	174683	main	.	.	.	clear-placed (existing final kept)	dot-english-corroborated
+9	2	1	174826	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+9	2	16	175179	main	.	.	.	clear-placed (existing final kept)	dot-english-corroborated
+9	3	2	175706	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+9	3	12	175916	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+9	8	5	178240	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+9	10	12	179766	main	;	;	;	clear-placed (existing final kept)	question-english-corroborated
+9	14	6	181881	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+9	14	10	181972	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+9	16	23	184567	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+9	17	35	184922	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+9	17	38	185024	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+9	17	49	185326	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+9	17	51	185365	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+9	20	29	187117	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+9	23	11	188831	main	.	.	.	clear-placed (existing final kept)	dot-english-corroborated
+9	24	12	189561	main	!	·	!	moved onto next word (pause superseded)	exclaim-english-corroborated
+9	25	17	190276	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+9	25	39	190910	main	.	.	.	clear-placed (existing final kept)	dot-english-corroborated
+9	26	8	191233	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+9	28	3	192135	main	.	.	.	clear-placed (existing final kept)	dot-english-corroborated
+9	28	14	192391	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+9	28	19	192543	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+9	30	6	193229	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+10	1	2	194249	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+10	1	10	194434	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+10	2	21	195280	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+10	3	39	196567	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+10	4	7	196765	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+10	4	8	196807	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+10	4	11	196899	main	!	·	!	moved onto next word (pause superseded)	exclaim-english-corroborated
+10	5	19	197355	main	.	;	;	clear-placed (existing final kept)	dot-english-corroborated
+10	9	10	199503	main	.	.	.	clear-placed (existing final kept)	dot-english-corroborated
+10	10	12	199911	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+10	11	8	200283	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+10	11	11	200395	main	;	;	;	clear-placed (existing final kept)	question-english-corroborated
+10	12	15	201269	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+10	13	10	202000	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+10	13	18	202203	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+10	14	11	203117	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+10	15	12	204129	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+10	15	34	204825	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+10	16	17	205349	main	;	;	;	clear-placed (existing final kept)	question-english-corroborated
+10	16	19	205393	main	;	;	;	clear-placed (existing final kept)	question-english-corroborated
+10	17	6	205633	main	.	;	;	clear-placed (existing final kept)	dot-english-corroborated
+10	18	25	207051	main	.	.	.	clear-placed (existing final kept)	dot-english-corroborated
+10	19	12	207665	main	;	;	;	clear-placed (existing final kept)	question-english-corroborated
+10	19	19	207857	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+10	19	30	208190	main	;	;	;	clear-placed (existing final kept)	question-english-corroborated
+10	19	38	208388	main	.	.	.	clear-placed (existing final kept)	dot-english-corroborated
+10	20	22	209282	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+10	22	49	210640	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+10	24	14	211754	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+10	24	16	211848	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+10	24	21	211985	main	;	;	;	clear-placed (existing final kept)	question-english-corroborated
+11	1	47	213257	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+11	2	35	214516	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+11	3	12	215549	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+11	4	7	216067	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+11	5	26	216816	main	.	.	.	clear-placed (existing final kept)	dot-english-corroborated
+11	6	1	217011	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+11	8	57	220196	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+11	9	7	220688	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+11	9	11	220822	main	.	.	.	clear-placed (existing final kept)	dot-english-corroborated
+11	11	1	221853	main	.	.	.	clear-placed (existing final kept)	dot-english-corroborated
+11	11	2	221896	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+11	11	22	222367	main	;	;	;	clear-placed (existing final kept)	question-english-corroborated
+11	12	11	223117	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+11	12	14	223197	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+11	12	33	224654	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+11	13	31	225489	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+11	13	33	225541	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+11	15	13	226086	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+11	15	18	226197	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+11	15	19	226236	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+11	17	13	227847	main	.	.	.	clear-placed (existing final kept)	dot-english-corroborated
+11	17	19	227995	main	.	.	.	clear-placed (existing final kept)	dot-english-corroborated
+11	20	20	230358	main	.	;	;	clear-placed (existing final kept)	dot-english-corroborated
+11	21	40	231692	main	.	.	.	clear-placed (existing final kept)	dot-english-corroborated
+11	22	22	232300	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+11	22	30	232456	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+11	22	51	232852	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+12	1	8	233160	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+12	1	10	233234	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+12	1	12	233307	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+12	1	13	233333	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+12	2	3	233650	main	.	;	;	clear-placed (existing final kept)	dot-english-corroborated
+12	2	5	233714	main	.	;	;	clear-placed (existing final kept)	dot-english-corroborated
+12	2	14	233944	main	;	;	;	clear-placed (existing final kept)	question-english-corroborated
+12	3	2	234260	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+12	4	5	234989	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+12	4	19	235315	main	!	·	!	moved onto next word (pause superseded)	exclaim-english-corroborated
+12	4	27	235494	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+12	5	7	236164	main	.	;	;	clear-placed (existing final kept)	dot-english-corroborated
+12	5	8	236200	main	;	;	;	clear-placed (existing final kept)	question-english-corroborated
+12	5	14	236346	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+12	6	3	236805	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+12	6	23	237251	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+12	7	15	238027	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+12	8	2	238221	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+12	8	5	238324	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+12	10	15	240448	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+12	10	31	240901	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+12	17	4	244895	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+12	17	9	245012	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+12	17	18	245246	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+12	20	5	247735	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+12	20	13	247934	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+12	20	15	247994	main	;	;	;	clear-placed (existing final kept)	question-english-corroborated
+12	21	14	248485	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+12	23	18	249986	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+12	24	20	251001	main	.	.	.	clear-placed (existing final kept)	dot-english-corroborated
+13	4	9	253327	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+13	5	29	254435	main	.	.	.	clear-placed (existing final kept)	dot-english-corroborated
+13	7	29	256063	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+13	14	10	259729	main	.	;	;	clear-placed (existing final kept)	dot-english-corroborated
+13	21	15	263146	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+13	22	19	263988	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+13	28	2	266756	main	.	.	.	clear-placed (existing final kept)	dot-english-corroborated
+13	29	11	267573	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+13	29	20	267798	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+14	4	11	269637	main	.	.	.	clear-placed (existing final kept)	dot-english-corroborated
+14	6	13	270563	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+14	6	15	270630	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+14	7	6	271654	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+14	9	8	272766	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+14	10	11	273572	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+14	16	3	275975	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+14	17	14	276569	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+14	18	21	277158	main	.	.	.	clear-placed (existing final kept)	dot-english-corroborated
+14	18	29	277321	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+14	19	10	277714	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+14	21	17	279076	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+14	22	9	279419	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+14	24	11	280409	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+14	24	13	280468	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+14	24	22	280690	main	.	.	.	clear-placed (existing final kept)	dot-english-corroborated
+14	25	10	281096	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+14	32	8	285429	main	.	.	.	clear-placed (existing final kept)	dot-english-corroborated
+14	33	13	286436	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+14	34	25	287405	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+14	35	3	287765	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+14	35	21	288421	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+14	36	12	289048	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+15	4	23	300223	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+16	1	6	304121	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+16	2	8	304512	main	.	.	.	clear-placed (existing final kept)	dot-english-corroborated
+16	3	10	305040	main	.	.	.	clear-placed (existing final kept)	dot-english-corroborated
+16	3	23	305288	main	.	.	.	clear-placed (existing final kept)	dot-english-corroborated
+16	3	29	305409	main	.	.	.	clear-placed (existing final kept)	dot-english-corroborated
+16	7	73	307675	main	.	.	.	clear-placed (existing final kept)	dot-english-corroborated
+16	8	10	307986	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+16	9	8	308457	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+16	9	15	308627	main	.	.	.	clear-placed (existing final kept)	dot-english-corroborated
+16	9	29	309060	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+16	9	37	309298	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+16	10	40	309838	main	.	.	.	clear-placed (existing final kept)	dot-english-corroborated
+16	12	47	310876	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+17	5	1	314676	main	.	.	.	clear-placed (existing final kept)	dot-english-corroborated
+17	7	8	315661	main	.	;	;	clear-placed (existing final kept)	dot-english-corroborated
+17	9	31	317172	main	.	.	.	clear-placed (existing final kept)	dot-english-corroborated
+18	2	5	440165	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+18	6	5	441402	main	;	;	;	clear-placed (existing final kept)	question-english-corroborated
+18	9	2	442289	main	.	.	.	clear-placed (existing final kept)	dot-english-corroborated
+18	15	21	444286	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+18	19	18	445360	main	.	.	.	clear-placed (existing final kept)	dot-english-corroborated
+18	31	11	448662	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+18	34	5	449820	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+18	36	10	450490	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+18	36	22	450641	main	!	·	!	moved onto next word (pause superseded)	exclaim-english-corroborated
+18	37	12	450919	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+18	38	38	451498	main	.	.	.	clear-placed (existing final kept)	dot-english-corroborated
+18	40	7	451929	main	.	.	.	clear-placed (existing final kept)	dot-english-corroborated
+19	4	8	383057	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+19	5	6	383149	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+19	5	8	383180	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+19	5	9	383199	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+19	6	5	383336	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+19	6	10	383410	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+19	9	2	383836	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+19	9	5	383875	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+19	9	26	384179	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+19	11	5	384568	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+19	15	5	385057	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+19	16	15	385393	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+19	17	14	385619	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+19	20	6	386549	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+19	20	9	386593	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+19	20	14	386664	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+19	22	4	387169	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+19	26	8	387975	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+19	30	8	388706	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+19	37	4	390888	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+19	37	17	391081	main	.	.	.	clear-placed (existing final kept)	dot-english-corroborated
+19	40	4	391772	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+19	40	10	391868	main	.	.	.	clear-placed (existing final kept)	dot-english-corroborated
+19	44	3	392708	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+19	44	10	392826	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+19	49	21	393985	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+19	50	18	394261	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+19	53	5	394643	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+19	53	7	394669	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+19	54	6	394771	main	.	.	.	clear-placed (existing final kept)	dot-english-corroborated
+19	54	24	395033	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+19	62	5	396450	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+19	64	9	396801	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+19	64	11	396839	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+19	65	3	396912	main	!	·	!	moved onto next word (pause superseded)	exclaim-english-corroborated
+19	66	7	397228	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+19	68	20	398081	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+19	74	2	399807	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+19	74	8	399873	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+19	80	2	401864	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+19	84	4	402611	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+19	85	11	402905	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+19	87	16	403327	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+19	88	41	403928	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+19	88	45	403972	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+19	90	9	404446	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+19	92	3	404784	main	.	.	.	clear-placed (existing final kept)	dot-english-corroborated
+19	95	2	405269	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+19	96	7	405526	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+19	98	6	405815	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+19	118	58	411393	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+19	127	6	413616	main	.	.	.	clear-placed (existing final kept)	dot-english-corroborated
+19	128	1	413629	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+19	131	7	413934	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+19	138	2	415128	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+19	138	4	415157	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+19	142	5	416007	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+19	143	15	416370	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+19	145	2	416696	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+19	145	4	416724	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+19	148	2	417086	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+19	150	1	417358	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+19	150	2	417370	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+20	7	20	424209	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+20	24	26	430396	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+21	2	24	433757	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+21	7	8	435359	main	.	.	.	clear-placed (existing final kept)	dot-english-corroborated
+21	9	15	436577	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+22	5	1	438483	main	.	.	.	clear-placed (existing final kept)	dot-english-corroborated
+22	5	5	438562	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+22	8	5	439272	main	;	;	;	clear-placed (existing final kept)	question-english-corroborated
+23	1	16	507101	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+23	3	14	508080	main	.	.	.	clear-placed (existing final kept)	dot-english-corroborated
+23	5	9	508651	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+23	6	7	509276	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+23	8	7	510083	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+23	8	12	510192	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+23	10	10	511079	main	.	.	.	clear-placed (existing final kept)	dot-english-corroborated
+23	14	12	512676	main	!	;	;	clear-placed (existing final kept)	exclaim-english-corroborated
+23	14	13	512706	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+23	20	2	514620	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+23	22	21	515410	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+23	32	9	519373	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+23	33	20	519899	main	!	,	!	moved onto next word (pause superseded)	exclaim-english-corroborated
+23	35	7	520484	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+23	38	5	521959	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+23	39	2	522351	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+23	39	4	522406	main	;	;	;	clear-placed (existing final kept)	question-english-corroborated
+23	40	11	522702	main	.	.	.	clear-placed (existing final kept)	dot-english-corroborated
+23	43	5	524197	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+23	51	7	527920	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+23	53	5	528712	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+23	56	7	529729	main	.	.	.	clear-placed (existing final kept)	dot-english-corroborated
+23	57	4	529866	main	;	;	;	clear-placed (existing final kept)	question-english-corroborated
+23	57	8	529933	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+23	57	11	530013	main	;	;	;	clear-placed (existing final kept)	question-english-corroborated
+23	58	7	530382	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+23	59	8	530774	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+23	59	13	530880	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+23	62	2	531802	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+23	65	19	533106	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+23	65	20	533131	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+23	66	5	533399	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+24	2	15	534576	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+24	2	17	534607	main	.	.	.	clear-placed (existing final kept)	dot-english-corroborated
+24	2	27	534867	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+24	2	28	534898	main	;	;	;	clear-placed (existing final kept)	question-english-corroborated
+24	2	32	534991	main	.	;	;	clear-placed (existing final kept)	dot-english-corroborated
+24	2	36	535072	main	;	;	;	clear-placed (existing final kept)	question-english-corroborated
+24	3	22	535637	main	.	.	.	clear-placed (existing final kept)	dot-english-corroborated
+24	5	12	536624	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+24	6	30	537611	main	.	.	.	clear-placed (existing final kept)	dot-english-corroborated
+24	11	11	540028	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+24	12	7	540483	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+24	12	10	540544	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+24	16	12	542605	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+24	17	22	543231	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+24	18	17	543710	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+24	20	14	544665	main	!	.	.	clear-placed (existing final kept)	exclaim-english-corroborated
+24	21	7	544922	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+24	23	18	546115	main	;	;	;	clear-placed (existing final kept)	question-english-corroborated
+24	23	32	546400	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+24	26	4	547337	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+24	27	14	548091	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+24	28	2	548831	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+24	28	10	548991	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+24	28	51	549712	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+24	30	17	550509	main	;	;	;	clear-placed (existing final kept)	question-english-corroborated
+24	31	6	550896	main	!	,	!	moved onto next word (pause superseded)	exclaim-english-corroborated
+24	31	17	551089	main	!	·	!	moved onto next word (pause superseded)	exclaim-english-corroborated
+24	31	18	551106	main	!	,	!	moved onto next word (pause superseded)	exclaim-english-corroborated
+24	33	14	552330	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+24	40	5	556179	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+24	42	15	557334	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+24	49	11	560633	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+24	51	33	562076	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+25	1	5	566863	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+25	1	15	567141	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+25	2	6	567484	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+25	2	9	567560	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+25	2	14	567706	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+25	4	18	568791	main	.	.	.	clear-placed (existing final kept)	dot-english-corroborated
+26	1	25	569597	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+26	2	2	569709	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+26	3	24	570457	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+26	5	1	570990	main	.	.	.	clear-placed (existing final kept)	dot-english-corroborated
+26	6	9	571587	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+26	7	22	572113	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+26	9	2	572695	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+26	12	13	574242	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+26	14	8	575344	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+26	14	11	575416	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+26	16	8	576084	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+26	16	15	576229	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+26	19	12	578898	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+26	23	14	581784	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+26	23	17	581850	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+26	23	47	582511	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+26	24	17	582905	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+26	25	7	583323	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+26	27	12	584278	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+26	28	5	584825	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+26	28	17	585076	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+26	28	18	585106	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+26	29	4	585411	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+26	30	24	586268	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+26	32	7	586980	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+26	32	21	587249	main	;	;	;	clear-placed (existing final kept)	question-english-corroborated
+26	33	11	587798	main	.	.	.	clear-placed (existing final kept)	dot-english-corroborated
+26	33	12	587844	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+26	34	13	588603	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+26	34	16	588687	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+26	34	24	588849	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+26	36	29	589942	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+26	37	14	590458	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+26	43	10	594737	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+26	44	5	595315	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+26	44	8	595406	main	.	.	.	clear-placed (existing final kept)	dot-english-corroborated
+26	44	28	595916	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+26	47	3	597399	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+27	1	10	600770	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+27	2	2	601098	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+27	7	1	607170	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+27	8	4	607970	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+27	8	17	608315	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+27	9	11	608811	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+27	1	10	611573	alternate	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+27	2	2	611857	alternate	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+27	7	5	617741	alternate	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+27	8	4	618453	alternate	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+27	8	17	618787	alternate	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+27	9	11	619284	alternate	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+27	10	16	620228	alternate	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+28	1	7	483698	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+28	3	5	484496	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+28	5	5	484961	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+28	5	15	485157	main	.	.	.	clear-placed (existing final kept)	dot-english-corroborated
+28	7	7	485457	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+28	7	14	485597	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+28	7	16	485632	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+28	8	9	485773	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+28	9	1	485885	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+28	9	10	486064	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+28	11	7	486622	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+28	13	10	487173	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+28	14	1	487289	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+29	4	2	494223	main	.	.	.	clear-placed (existing final kept)	dot-english-corroborated
+30	4	6	490998	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+32	4	6	495598	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+33	1	10	487705	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+33	6	9	489285	main	.	.	.	clear-placed (existing final kept)	dot-english-corroborated
+33	7	3	489487	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+33	7	6	489549	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+33	7	7	489572	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+33	7	10	489641	main	;	;	;	clear-placed (existing final kept)	question-english-corroborated
+33	7	16	489760	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+34	3	5	496847	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+35	1	15	497438	main	.	.	.	clear-placed (existing final kept)	dot-english-corroborated
+35	3	11	498081	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+35	3	13	498110	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+38	1	6	500540	main	.	.	.	clear-placed (existing final kept)	dot-english-corroborated
+38	3	5	501280	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+38	3	9	501389	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+38	6	13	502229	main	.	,	.	moved onto next word (pause superseded)	dot-english-corroborated
+38	9	5	503211	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+38	13	2	504559	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+38	13	6	504674	main	;	;	;	clear-placed (existing final kept)	question-english-corroborated
+39	1	6	505491	main	.	.	.	clear-placed (existing final kept)	dot-english-corroborated
+39	2	6	505914	main	.	·	.	moved onto next word (pause superseded)	dot-english-corroborated
+39	3	2	506251	main	;	;	;	clear-placed (existing final kept)	question-english-corroborated
+39	3	19	506665	main	.	.	.	clear-placed (existing final kept)	dot-english-corroborated
+4	17	27	89049	main	.	.	.	clear-placed (existing final kept)	fill-hint
+4	17	27	89050	main	.	.	.	clear-placed (existing final kept)	fill-hint
+11	5	19	216633	main	.	.	.	clear-placed (existing final kept)	fill-hint
+24	7	27	538214	main	.	.	.	clear-placed (existing final kept)	fill-hint
+70	1	22	563338	main	.	.	.	clear-placed (existing final kept)	fill-hint
+75	1	38	622169	main	.	.	.	clear-placed (existing final kept)	fill-hint
+80	13	14	324937	main	!	!	!	clear-placed (existing final kept)	fill-hint
+81	10	72	351222	main	.	.	.	clear-placed (existing final kept)	fill-hint
+82	1	29	358317	main	.	.	.	clear-placed (existing final kept)	fill-hint
+83	7	23	374710	main	.	.	.	clear-placed (existing final kept)	fill-hint
+84	18	14	382421	main	.	.	.	clear-placed (existing final kept)	fill-hint
+84	18	24	382569	main	.	.	.	clear-placed (existing final kept)	fill-hint
+87	39	16	473728	main	;	;	;	clear-placed (existing final kept)	fill-hint
+87	39	21	473796	main	;	;	;	clear-placed (existing final kept)	fill-hint
+88	5	10	334587	alternate	!	.	.	clear-placed (existing final kept)	fill-hint
+88	10	6	330364	main	.	.	.	clear-placed (existing final kept)	fill-hint
+90	6	0	480241	main	.	.	.	clear-placed (existing final kept)	fill-hint
+90	7	0	480353	main	.	.	.	clear-placed (existing final kept)	fill-hint
+90	8	5	480533	main	.	.	.	clear-placed (existing final kept)	fill-hint
+90	10	0	481274	main	.	.	.	clear-placed (existing final kept)	fill-hint
+90	18	9	483470	main	.	.	.	clear-placed (existing final kept)	fill-hint
+91	2	27	418308	main	.	.	.	clear-placed (existing final kept)	fill-hint
+91	4	9	419007	main	.	.	.	clear-placed (existing final kept)	fill-hint
+91	4	13	419077	main	.	.	.	clear-placed (existing final kept)	fill-hint
+91	12	15	421461	main	.	.	.	clear-placed (existing final kept)	fill-hint
+91	14	28	421594	main	.	.	.	clear-placed (existing final kept)	fill-hint
+91	14	35	421641	main	.	.	.	clear-placed (existing final kept)	fill-hint

@@ -1,0 +1,189 @@
+Book:Chapter:Verse	WordID	Stream	Verdict	FinalMark	Action	PunctBefore	PunctAfter
+1:11:13	5703	main	MOVE	.	moved onto tail word (supersedes ',')	.	,->.
+1:24:11	12573	main	KEEP	.	kept	.	,
+1:27:41	16104	main	MOVE	.	moved onto tail word (supersedes '·')	.	·->.
+1:29:6	16894	main	MOVE	.	dropped placed; existing final kept	.	.
+1:32:30	20293	main	UNCERTAIN		left unchanged	;	.
+1:33:1	20384	main	MOVE	.	moved onto tail word (supersedes '·')	.	·->.
+1:39:9	24434	main	MOVE	.	moved onto tail word (supersedes '·')	.	·->.
+1:49:22	31774	main	MOVE	.	moved onto tail word (supersedes '·')	.	·->.
+2:8:6	36724	main	KEEP	.	kept	.	.
+2:20:17	44626	main	MOVE	.	moved onto tail word (supersedes '·')	.	·->.
+2:22:23	45964	main	KEEP	.	kept	.	·
+2:25:9	47311	main	UNCERTAIN		left unchanged	.	.
+2:25:33	47759	main	KEEP	.	kept	.	.
+2:30:1	50965	main	KEEP	.	kept	.	·
+2:32:13	52320	main	MOVE	.	moved onto tail word (supersedes ',')	.	,->.
+3:5:5	59486	main	MOVE	.	moved onto tail word (supersedes ',')	.	,->.
+3:7:1	60516	main	KEEP	.	kept	.	.
+3:7:5	60606	main	KEEP	.	kept	.	.
+3:23:44	73191	main	MOVE	.	dropped placed; existing final kept	.	.
+4:3:13	78218	main	KEEP	.	kept	.	·
+4:13:29	85868	main	KEEP	.	kept	.	,
+4:17:26	89037	main	KEEP	.	kept	.	.
+5:1:2	101560	main	MOVE	.	dropped placed; existing final kept	.	.
+5:5:21	105689	main	MOVE	.	moved onto tail word (supersedes '·')	.	·->.
+5:14:19	111586	main	KEEP	.	kept	.	.
+5:15:2	111907	main	MOVE	.	moved onto tail word (supersedes ',')	.	,->.
+5:31:29	122678	main	KEEP	.	kept	.	·
+6:9:13	129335	main	KEEP	.	kept	.	;
+6:24:6	138552	main	MOVE	.	moved onto tail word (supersedes '·')	.	·->.
+7:8:23	161932	alternate	KEEP	.	kept	.	.
+7:17:7	168306	alternate	KEEP	.	kept	.	·
+8:4:8	173760	main	MOVE	.	moved onto tail word (supersedes '·')	.	·->.
+9:9:7	178830	main	MOVE	.	dropped placed; existing final kept	.	.
+10:2:13	195088	main	MOVE	.	moved onto tail word (supersedes ',')	.	,->.
+10:6:2	197533	main	UNCERTAIN		left unchanged	.	,
+10:14:19	203351	main	MOVE	;	dropped placed; existing final kept	.	;
+10:19:40	208445	main	KEEP	.	kept	.	.
+11:10:7	221104	main	MOVE	!	moved onto tail word (supersedes ',')	!	,->!
+12:12:3	241662	main	MOVE	.	dropped placed; existing final kept	.	.
+13:2:16	252375	main	KEEP	.	kept	.	·
+13:4:23	253595	main	KEEP	.	kept	.	·
+13:6:4	254595	main	KEEP	.	kept	.	,
+13:7:16	255832	main	KEEP	.	kept	.	,
+14:4:16	269763	main	MOVE	.	dropped placed; existing final kept	.	.
+14:18:34	277462	main	MOVE	.	moved onto tail word (supersedes ',')	.	,->.
+14:25:25	281531	main	MOVE	.	dropped placed; existing final kept	.	.
+14:36:21	289294	main	MOVE	.	moved onto tail word (supersedes ',')	.	,->.
+16:6:18	306919	main	MOVE	.	dropped placed; existing final kept	.	.
+16:7:69	307584	main	KEEP	.	kept	.	.
+18:10:1	442674	main	MOVE	.	moved onto tail word (supersedes '·')	.	·->.
+18:16:13	444628	main	KEEP	.	kept	.	.
+18:16:14	444640	main	KEEP	.	kept	.	,
+18:18:3	444936	main	MOVE	;	dropped placed; existing final kept	;	;
+18:24:9	446857	main	MOVE	.	dropped placed; existing final kept	.	.
+18:30:2	448195	main	KEEP	;	kept	;	.
+18:30:16	448359	main	MOVE	.	moved onto tail word (supersedes '·')	.	·->.
+18:40:7	451930	main	KEEP	.	kept	.	·
+18:40:23	452100	main	KEEP	.	kept	.	;
+18:42:11	452752	main	MOVE	.	moved onto tail word (supersedes '·')	.	·->.
+19:31:10	389174	main	MOVE	.	dropped placed; existing final kept	.	.
+19:37:16	391070	main	KEEP	.	kept	.	,
+19:37:17	391082	main	MOVE	.	moved onto tail word (supersedes ',')	.	,->.
+19:44:1	392672	main	KEEP	.	kept	.	·
+19:59:10	396016	main	MOVE	.	dropped placed; existing final kept	.	.
+19:107:10	408960	main	MOVE	.	dropped placed; existing final kept	.	.
+19:137:7	415087	main	MOVE	.	dropped placed; existing final kept	.	.
+20:4:21	423084	main	MOVE	.	moved onto tail word (supersedes ',')	.	,->.
+20:8:7	424372	main	MOVE	.	moved onto tail word (supersedes '·')	.	·->.
+20:16:13	427178	main	MOVE	.	dropped placed; existing final kept	.	.
+20:22:19	429247	main	MOVE	.	dropped placed; existing final kept	.	.
+21:7:23	435609	main	KEEP	.	kept	.	.
+22:6:9	438907	main	KEEP	.	kept	.	;
+23:13:10	512195	main	MOVE	.	moved onto tail word (supersedes ',')	.	,->.
+23:27:5	516890	main	KEEP	.	kept	.	.
+23:34:17	520364	main	KEEP	.	kept	.	,
+23:35:8	520509	main	MOVE	.	moved onto tail word (supersedes '·')	.	·->.
+23:42:1	523621	main	MOVE	.	moved onto tail word (supersedes '·')	.	·->.
+23:65:9	532864	main	MOVE	.	moved onto tail word (supersedes ',')	.	,->.
+25:1:1	566745	main	KEEP	.	kept	.	,
+25:2:18	567799	main	KEEP	.	kept	.	,
+26:21:31	580757	main	KEEP	.	kept	.	,
+26:24:26	583122	main	MOVE	;	dropped placed; existing final kept	.	;
+26:26:10	583741	main	MOVE	.	moved onto tail word (supersedes ',')	.	,->.
+26:27:34	584683	main	KEEP	.	kept	.	,
+26:40:13	592452	main	MOVE	.	moved onto tail word (supersedes '·')	.	·->.
+26:41:24	593870	main	MOVE	.	dropped placed; existing final kept	.	.
+26:45:22	596574	main	MOVE	.	dropped placed; existing final kept	.	.
+27:6:17	606817	main	KEEP	.	kept	.	.
+27:11:30	610651	main	KEEP	.	kept	.	,
+27:4:9	615121	alternate	KEEP	.	kept	.	,
+27:4:12	615188	alternate	KEEP	.	kept	.	,
+27:6:1	616868	alternate	MOVE	.	moved onto tail word (supersedes ',')	.	,->.
+27:7:28	618330	alternate	MOVE	,	dropped placed; existing final kept	.	,
+27:11:30	621121	alternate	KEEP	.	kept	.	,
+28:7:15	485614	main	MOVE	.	dropped placed; existing final kept	.	.
+28:12:9	486875	main	KEEP	.	kept	.	,
+29:3:2	494121	main	MOVE	.	moved onto tail word (supersedes '·')	.	·->.
+29:4:9	494392	main	KEEP	!	kept	!	!
+30:6:10	491905	main	KEEP	.	kept	.	,
+33:1:10	487697	main	KEEP	.	kept	.	·
+33:7:7	489575	main	MOVE	.	dropped placed; existing final kept	.	.
+34:2:11	496656	main	KEEP	!	kept	!	,
+35:2:19	497853	main	UNCERTAIN	.	left unchanged	!	,
+4:17:18	88851	main	MOVE	.	dropped placed; existing final kept	.	.
+10:19:44	208594	main	MOVE	;	dropped placed; existing final kept	.	;
+17:5:1	314721	main	KEEP	.	kept	.	·
+17:5:1	314780	main	KEEP	;	kept	;	.
+17:5:1	314783	main	MOVE	!	dropped placed; existing final kept	.	!
+20:32:9	430977	main	KEEP	.	kept	.	.
+20:33:26	431567	main	KEEP	.	kept	.	.
+23:8:23	510428	main	KEEP	.	kept	.	·
+24:30:26	550711	main	KEEP	.	kept	.	.
+24:30:29	550775	main	KEEP	.	kept	.	·
+24:30:31	550794	main	KEEP	;	kept	;	,
+28:2:25	484388	main	MOVE	.	dropped placed; existing final kept	.	.
+73:1:24	599299	main	KEEP	.	kept	.	.
+75:1:41	622193	main	KEEP	.	kept	.	.
+75:1:29	623077	alternate	KEEP	.	kept	.	.
+75:1:41	623247	alternate	MOVE	.	dropped placed; existing final kept	.	.
+75:1:53	622337	main	MOVE	.	dropped placed; existing final kept	.	.
+75:1:53	623466	alternate	MOVE	.	dropped placed; existing final kept	.	.
+77:4:8	291841	main	KEEP	.	kept	.	.
+77:4:8	291844	main	KEEP	.	kept	.	.
+77:4:9	291850	main	KEEP	.	kept	.	.
+77:4:14	291944	main	KEEP	;	kept	;	;
+77:5:16	293238	main	KEEP	.	kept	.	.
+77:6:10	294632	main	MOVE	;	moved onto tail word (supersedes '.')	;	.->;
+77:9:53	298348	main	KEEP	.	kept	.	.
+80:11:3	323428	main	KEEP	.	kept	.	.
+80:13:11	324846	main	KEEP	.	kept	!	!
+80:16:1	326117	main	KEEP	.	kept	.	.
+81:5:48	344880	main	KEEP	.	kept	.	.
+81:7:36	347309	main	MOVE	.	moved onto tail word (supersedes ',')	.	,->.
+81:8:13	347902	main	MOVE	.	dropped placed; existing final kept	.	.
+81:10:75	351291	main	KEEP	.	kept	.	.
+82:3:11	359332	main	KEEP	.	kept	.	.
+82:7:6	362502	main	MOVE	.	dropped placed; existing final kept	.	.
+82:7:18	362753	main	MOVE	.	dropped placed; existing final kept	.	.
+83:6:27	373814	main	KEEP	.	kept	!	.
+84:8:16	378387	main	KEEP	.	kept	;	;
+84:10:19	379353	main	UNCERTAIN		left unchanged	.	!
+87:10:19	463382	main	KEEP	;	kept	;	.
+87:10:19	463384	main	KEEP	.	kept	.	;
+87:10:19	463392	main	KEEP	.	kept	.	;
+87:10:19	463394	main	KEEP	;	kept	;	.
+87:10:19	463396	main	KEEP	.	kept	.	;
+87:19:10	466380	main	KEEP	.	kept	.	.
+87:22:21	467527	main	KEEP	.	kept	.	.
+88:2:6	327322	main	KEEP	.	kept	.	.
+88:2:3	333024	alternate	MOVE	.	dropped placed; existing final kept	.	.
+88:2:6	333091	alternate	KEEP	.	kept	.	.
+88:3:15	327894	main	KEEP	.	kept	.	.
+88:5:14	334761	alternate	MOVE	.	dropped placed; existing final kept	.	.
+88:6:15	335483	alternate	KEEP	.	kept	.	.
+88:7:17	329832	main	MOVE	.	dropped placed; existing final kept	.	.
+88:7:1	335739	alternate	MOVE	.	dropped placed; existing final kept	!	.
+88:7:17	336213	alternate	MOVE	.	dropped placed; existing final kept	.	.
+88:7:17	336216	alternate	KEEP	.	kept	.	.
+88:8:17	330127	main	KEEP	.	kept	.	.
+88:8:21	336710	alternate	KEEP	.	kept	.	.
+88:10:7	330369	main	KEEP	.	kept	.	.
+88:10:7	330372	main	KEEP	.	kept	.	.
+88:10:13	330561	main	KEEP	.	kept	.	.
+88:10:6	337002	alternate	KEEP	.	kept	.	.
+88:10:6	337028	alternate	KEEP	.	kept	.	.
+88:10:7	337039	alternate	UNCERTAIN		left unchanged	!	.
+88:10:13	337318	alternate	MOVE	.	dropped placed; existing final kept	.	.
+88:11:9	330710	main	MOVE	.	dropped placed; existing final kept	.	.
+88:11:9	330712	main	KEEP	.	kept	.	.
+88:11:9	337536	alternate	MOVE	.	dropped placed; existing final kept	.	.
+88:11:9	337538	alternate	KEEP	.	kept	.	.
+88:11:17	337820	alternate	KEEP	.	kept	.	.
+88:12:17	331226	main	KEEP	.	kept	.	.
+88:12:17	338179	alternate	KEEP	.	kept	.	.
+88:12:20	338248	alternate	KEEP	.	kept	.	.
+90:8:0	480479	main	KEEP	.	kept	.	.
+90:8:17	480718	main	KEEP	.	kept	.	.
+90:9:0	480992	main	KEEP	.	kept	.	.
+90:11:0	481413	main	KEEP	.	kept	.	.
+90:12:0	481558	main	KEEP	.	kept	.	.
+90:17:29	482983	main	MOVE	.	dropped placed; existing final kept	.	.
+91:1:9	417664	main	KEEP	.	kept	.	·
+91:3:7	418730	main	KEEP	.	kept	.	.
+91:3:10	418772	main	MOVE	.	dropped placed; existing final kept	.	.
+91:4:3	418898	main	MOVE	.	dropped placed; existing final kept	.	.
+91:4:9	419008	main	KEEP	.	kept	.	.
+91:4:14	419083	main	KEEP	.	kept	.	.
+91:5:11	419268	main	KEEP	.	kept	.	.

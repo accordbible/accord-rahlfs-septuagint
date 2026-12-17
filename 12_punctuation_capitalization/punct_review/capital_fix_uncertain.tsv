@@ -1,0 +1,8 @@
+Book	Chapter	Verse	WordID	Stream	GreekWord	Lexeme	FormattedWord	OldPunct	NewPunct	ExpectCap	Note
+77	8	71	296987	main	κύριε	κύριος	Κύριε	.	,	0	split mid 0.71 [203, 5983, 0, 2419]
+80	6	19	320390	main	κύριε	κύριος	Κύριε	.	,	0	split mid 0.71 [203, 5983, 0, 2419]
+80	9	2	322334	main	κύριε	κύριος	Κύριε	.	,	0	split mid 0.71 [203, 5983, 0, 2419]
+83	2	2	370275	main	κύριε	κύριος	Κύριε	.	,	0	split mid 0.71 [203, 5983, 0, 2419]
+91	14	12	421532	main	θεὲ	θεός	Θεὲ	.		0	split mid 0.93 [16, 3700, 0, 293]
+91	14	13	421535	main	κύριε	κύριος	Κύριε	.		0	split mid 0.71 [203, 5983, 0, 2419]
+89	9	1	455677	main	θεὲ	θεός	Θεὲ	.		0	split mid 0.93 [16, 3700, 0, 293]

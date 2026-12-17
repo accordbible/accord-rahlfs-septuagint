@@ -1,0 +1,570 @@
+Book	Chapter	Verse	WordID	Stream	Verdict	Basis	FallbackWord	QuoteOpenAtEnd	ChapterEnd
+2	7	29	36575	main	ends	chapter end; clause completes with anabesontai	βάτραχοι	0	1
+3	5	20	59879	main	continues	eipen legon; speech begins next verse	λέγων	0	0
+3	5	21	59907	main	continues	enumeration continues: or has found something lost	πλησίον	1	0
+3	5	22	59930	main	ends	protasis list complete; kai estai apodosis opens fresh sentence	τούτοις	1	0
+3	5	23	59959	main	continues	enumeration continues: from every matter about which	εὗρεν	1	0
+3	7	35	61195	main	ends	heading before next closes sentence	κυρίῳ	0	0
+3	7	37	61235	main	continues	law list; 'just as the Lord commanded' attaches	σωτηρίου	0	0
+4	17	16	88801	main	continues	legon; speech begins next verse	λέγων	0	0
+6	12	22	131641	main	continues	king-list continues next verse	Χερμελ	0	0
+11	5	19	216634	main	ends	inner quote completes; kai nyn enteilai begins fresh clause	μου	1	0
+11	5	29	216890	main	continues	tally continues: besides the appointed officials	ὄρει	0	0
+16	3	36	305573	main	continues	clause continues: and do not cover over	αἰχμαλωσίας	1	0
+16	10	11	309390	main	continues	name list continues next verse	Αναν	0	0
+16	12	38	310661	main	continues	prepositional chain of places continues	πλατέος	0	0
+16	12	40	310709	main	continues	name list continues: and the priests	ἐμοῦ	0	0
+16	12	41	310721	main	continues	name list continues: and Maasias	σάλπιγξιν	0	0
+18	35	3	450234	main	ends	quoted question completes; new sentence follows	ἁμαρτών	1	0
+19	63	3	396582	main	continues	relative who sharpened their tongues continues	ἀνομίαν	0	0
+19	135	23	414792	main	continues	coordinated clause; English merges 135:23-24	αὐτοῦ	0	0
+20	30	8	430271	main	continues	hina clause continues: so that I not full	αὐτάρκη	0	0
+20	30	18	430574	main	continues	colon; enumeration continues as apposition	ἐπιγινώσκω	0	0
+20	30	21	430614	main	continues	colon; ean list items continue	φέρειν	0	0
+20	30	22	430621	main	continues	ean list item continues	σιτίων	0	0
+20	30	24	430648	main	continues	colon; appositive list continues	σοφῶν	0	0
+20	30	25	430659	main	continues	list item continues: and the rock-badgers	τροφήν	0	0
+20	30	26	430672	main	continues	list item continues: the locust	οἴκους	0	0
+20	30	27	430682	main	continues	list item continues: and the gecko	εὐτάκτως	0	0
+20	30	29	430705	main	continues	colon; appositive list continues	διαβαίνει	0	0
+20	30	30	430715	main	continues	list continues: and a rooster	κτῆνος	0	0
+20	31	4	430820	main	continues	hina clause continues: so that they not forget	πινέτωσαν	1	0
+20	31	6	430845	main	continues	hina clause continues: so that they forget poverty	ὀδύναις	1	0
+20	31	28	432844	main	ends	colon; fresh sentence: many daughters have acquired	αὐτήν	0	0
+20	34	25	431918	main	continues	hina clause continues: so that you may have	ὀρεινόν	0	0
+20	36	24	432568	main	continues	participles continue; main verb falls next verse	ἀναγγείλωσιν	0	0
+24	7	27	538215	main	ends	chapter end; quoted sentence completes	αὐτῶν	1	1
+24	30	20	550602	main	ends	quoted question completes; idou opens new sentence	ἐμέ	1	0
+24	32	25	551708	main	continues	king-list continues next verse	Περσῶν	0	0
+24	32	27	551760	main	ends	quote completes; kai estai opens new sentence	ὑμῶν	0	0
+24	32	29	551811	main	ends	quote completes; prophesy command new sentence	γῆς	0	0
+24	34	19	552934	main	continues	speech open; relative hon continues	σκευῶν	1	0
+24	34	20	552945	main	ends	chapter end; relative clause with ebalen completes	Ιερουσαλημ	1	1
+25	0	1	566734	main	continues	eipen introduces lament continuing next chapter	εἶπεν	0	1
+26	11	11	573665	main	continues	and you will know continues	ὑμᾶς	1	0
+26	11	12	573670	main	ends	quote completes; kai egeneto narration follows	κύριος	0	0
+26	21	33	580817	main	continues	sword address continues: in your empty vision	στίλβῃς	0	0
+26	21	37	580905	main	ends	chapter end; sentence completes	λελάληκα	0	1
+28	2	25	484391	main	ends	chapter end; quoted speech completes	σύ	0	1
+29	4	1	494211	main	continues	temporal clause hanging; apodosis next verse	Ιερουσαλημ	0	0
+29	4	5	494321	main	continues	object-fronted enumeration of same verb chain	ὑμῶν	0	0
+39	3	22	506758	main	continues	relative who will restore continues	ἐπιφανῆ	0	0
+70	1	1	562840	main	continues	temporal phrases attach to same sentence	Βαβυλῶνι	0	0
+70	1	3	562889	main	continues	prep chain continues: and in the hearing	βίβλον	0	0
+70	1	6	562937	main	continues	and sent it continues same sentence	χείρ	0	0
+70	1	7	562964	main	continues	when he took continues same sentence	Ιερουσαλημ	0	0
+70	1	8	562994	main	continues	prep chain continues: after Nebuchadnezzar	Ιουδα	0	0
+70	1	15	563187	main	continues	enumeration of groups continues	Ιερουσαλημ	1	0
+70	1	16	563207	main	continues	relative: of whom we sinned continues	ἡμῶν	1	0
+70	1	22	563339	main	ends	chapter end; clause completes	ἡμῶν	0	1
+70	2	2	563391	main	continues	article-infinitive to eat continues	Μωυσῆ	0	0
+70	2	11	563573	main	continues	confession supplies main verbs of invocation	αὕτη	0	0
+70	2	14	563624	main	continues	hina clause continues: that whole earth know	ἡμᾶς	0	0
+70	2	17	563695	main	continues	contrast continues: but the soul	κυρίῳ	0	0
+70	2	19	563748	main	continues	causal because you sent continues	ἡμῶν	0	0
+70	2	20	563769	main	continues	legon introduces quote continuing	λέγων	0	0
+70	2	22	563802	main	continues	protasis hanging; apodosis next verse	Βαβυλῶνος	1	0
+70	2	27	563936	main	continues	katha comparison continues: just as you spoke	μέγαν	0	0
+70	2	28	563956	main	continues	legon introduces quote continuing	λέγων	0	0
+70	2	29	563981	main	continues	causal because I knew continues	ἐκεῖ	1	0
+70	2	30	564001	main	continues	coordinated promise chain continues	αὐτῶν	1	0
+70	2	31	564016	main	continues	coordinated promise chain continues	ἀκούοντα	1	0
+70	3	2	564133	main	continues	causal because you sit continues	σου	0	0
+70	3	5	564190	main	continues	causal because you are Lord continues	τούτῳ	0	0
+70	3	6	564200	main	continues	causal for this reason continues	κύριε	0	0
+70	3	16	564363	main	continues	question continues; appositive next verse	γῆς	0	0
+70	3	17	564387	main	continues	question continues: those who craft silver	αὐτῶν	0	0
+70	3	20	564423	main	continues	negative series continues: nor did they understand	ἔγνωσαν	0	0
+70	3	22	564447	main	continues	enumeration continues: neither sons of Agar	Θαιμαν	0	0
+73	1	34	599513	main	ends	quote completes; kai eipen Habakkuk follows	Βαβυλῶνι	0	0
+75	1	10	622732	alternate	continues	causal because they were ashamed continues	αὐτῶν	0	0
+75	1	36	622141	main	continues	utterance continues inside quote	αὐτῆς	1	0
+75	1	38	622170	main	ends	utterance completes; new sentence proseelthontes	οὗτοι	1	0
+75	1	40	622187	main	ends	quoted question completes; narration follows	ἄνθρωπος	1	0
+75	1	40	623242	alternate	continues	utterance continues: but she refused	νεανίσκος	1	0
+75	1	42	623286	alternate	continues	invocation continues; main clause next verse	αὐτῶν	1	0
+75	1	52	622315	main	continues	address continues: entrusted to hear and judge	πρότερον	1	0
+75	1	52	623448	alternate	continues	participial address continues	πρότερον	1	0
+75	1	53	622339	main	ends	quote completes; nyn oun new question	ἀποκτενεῖς	1	0
+75	1	53	623468	alternate	ends	quote completes; nyn oun new question	ἀποκτενεῖς	1	0
+75	1	61	623634	alternate	continues	infinitive to do according to law continues	πλησίον	0	0
+77	1	1	289404	main	continues	participles continue same sentence	πρώτου	0	0
+77	1	10	289616	main	continues	participle having loaves continues	Λευῖται	0	0
+77	1	11	289622	main	continues	prep chain continues: and according to divisions	φυλὰς	0	0
+77	1	54	290600	main	continues	infinitive chain continues: until land satisfied	Ιερεμιου	0	0
+77	2	1	290650	main	continues	legon introduces decree continuing	λέγων	0	0
+77	2	9	290868	main	continues	vessel list continues next verse	ἐννέα	0	0
+77	2	12	290953	main	ends	v13 dative opens quoted letter address; narrative clause complete	ἐπιστολήν	0	0
+77	2	21	291194	main	continues	revolts list continues; strong kings clause next	συντελοῦντες	1	0
+77	2	23	291220	main	continues	purpose chain continues: καὶ προνοηθῆναι ὅπως	πόλιν	1	0
+77	3	1	291314	main	continues	satraps enumeration continues with καί	Περσίδος	0	0
+77	3	4	291375	main	ends	reporting clause complete; εἴπωμεν opens speech	ἕτερον	0	0
+77	3	5	291402	main	continues	reward list continues: καὶ πορφύραν περιβαλέσθαι	μεγάλα	1	0
+77	3	6	291424	main	continues	καὶ δεύτερος καθιεῖται continues promised rewards	τράχηλον	1	0
+77	3	8	291454	main	ends	reporting εἶπαν complete; speech opens next	εἶπαν	0	0
+77	3	17	291588	main	ends	reporting ἔφη οὕτως complete; speech opens	οὕτως	0	0
+77	4	18	292022	main	continues	καὶ ταῦτα πάντα ἀφέντες participle continues	κάλλει	1	0
+77	4	29	292220	main	continues	καὶ ἀφαιροῦσαν participle continues scene	βασιλέως	1	0
+77	4	43	292537	main	continues	vow items continue: καὶ πάντα τὰ σκεύη	παρέλαβες	1	0
+77	4	49	292706	main	continues	decree stipulations continue: καὶ πᾶσαν τὴν χώραν	αὐτῶν	0	0
+77	4	50	292726	main	continues	decree continues: καὶ εἰς τὴν οἰκοδομὴν	Ιουδαίων	0	0
+77	4	51	292740	main	continues	decree continues: καὶ ἐπὶ τὸ θυσιαστήριον	οἰκοδομηθῆναι	0	0
+77	4	52	292758	main	continues	decree continues: καὶ πᾶσιν τοῖς προσβαίνουσιν	ἐνιαυτόν	0	0
+77	4	58	292868	main	ends	reporting λέγων complete; hymn quote opens	λέγων	0	0
+77	4	62	292924	main	continues	purpose infinitive ἀναβῆναι continues	ἄφεσιν	0	0
+77	5	4	293029	main	continues	roster items continue the names frame	αὐτῶν	0	0
+77	5	5	293060	main	continues	relative pronoun ὃς ἐλάλησεν continues	Ιουδα	0	0
+77	5	29	293425	main	continues	genealogy υἱοὶ series continues	Αγγαβα	0	0
+77	5	30	293441	main	continues	genealogy υἱοὶ series continues	Γεδδουρ	0	0
+77	5	31	293475	main	continues	genealogy υἱοὶ series continues	Βασαλωθ	0	0
+77	5	32	293491	main	continues	genealogy υἱοὶ series continues	Ατιφα	0	0
+77	5	33	293506	main	continues	genealogy υἱοὶ series continues	Σαφυθι	0	0
+77	5	43	293719	main	continues	vow continues: καὶ δοῦναι εἰς τὸ	δύναμιν	0	0
+77	5	47	293822	main	continues	purpose infinitive προσενέγκαι continues	Ισραηλ	0	0
+77	5	54	294025	main	continues	'began' hangs; ἐθεμελίωσαν completes next verse	Ιερουσαλημ	0	0
+77	5	60	294205	main	continues	many-with-trumpets parallel continues the sentence	μεγάλου	0	0
+77	5	61	294214	main	continues	ὥστε result clause continues	φωνῇ	0	0
+77	6	3	294469	main	ends	reporting εἶπαν complete; question speech opens	αὐτοῖς	0	0
+77	6	7	294544	main	ends	EN tail complete; χαίρειν prescript independent	ἡγεμόνες	0	0
+77	6	8	294594	main	continues	letter continues: καὶ τὰ ἔργα ἐκεῖνα	τοίχοις	1	0
+77	6	10	294634	main	ends	quoted question completes; narration ἐπηρωτήσαμεν next	θεμελιοῦτε	1	0
+77	6	19	294833	main	ends	quoted report completes; νῦν οὖν new sentence	συντέλειαν	1	0
+77	6	22	294907	main	ends	τάδε closes intro; quoted decree independent	τάδε	0	0
+77	6	23	294927	main	continues	dimensions continue: οὗ τὸ ὕψος πήχεων	ἐνδελεχοῦς	1	0
+77	6	29	295117	main	continues	ὅπως προσφέρωνται continues provisions	ἀναμφισβητήτως	1	0
+77	7	1	295227	main	continues	participle κατακολουθήσαντες lacks main verb; ἐπεστάτουν next	προσταγεῖσιν	0	0
+77	7	7	295328	main	continues	victim list continues: χιμάρους ὑπὲρ ἁμαρτίας	τετρακοσίους	0	0
+77	7	14	295460	main	continues	causal ὅτι μετέστρεψεν continues	κυρίου	0	0
+77	8	1	295496	main	continues	genealogy continues: τοῦ Σαδδουκου	Σαλημου	0	0
+77	8	8	295664	main	ends	τὸ ὑποκείμενον closes intro; prescript independent	ὑποκείμενον	0	0
+77	8	11	295719	main	continues	ὅπως ἐπισκέψωνται continues	συμβουλευταῖς	1	0
+77	8	12	295735	main	continues	καὶ ἀπενεγκεῖν continues instruction	κυρίου	1	0
+77	8	13	295783	main	continues	συναχθῆναι continues	Ιερουσαλημ	1	0
+77	8	14	295799	main	continues	ὥστε προσενεγκεῖν continues	ἀκόλουθα	1	0
+77	8	17	295851	main	continues	καὶ τὰ λοιπά ὅσα continues	Ιερουσαλημ	1	0
+77	8	19	295904	main	continues	ὁμοίως δὲ continues provisions	ἑκατόν	1	0
+77	8	28	296119	main	continues	roster items continue the names frame	βασιλέως	0	0
+77	8	42	296315	main	continues	participle εὑρὼν; main verb ἀπέστειλαν next	ἐκεῖ	0	0
+77	8	43	296337	main	continues	καὶ εἶπα αὐτοῖς ἐλθεῖν continues	ἐπιστήμονας	0	0
+77	8	44	296351	main	continues	participle ἐντειλάμενος continues	γαζοφυλακίου	0	0
+77	8	46	296403	main	continues	roster continues: καὶ Ασεβηβιαν καὶ Αννουνον	ὀκτώ	0	0
+77	8	47	296420	main	continues	roster continues: καὶ ἐκ τῶν ἱεροδούλων	εἴκοσι	0	0
+77	8	49	296452	main	continues	purpose infinitive ζητῆσαι continues	ἡμῶν	0	0
+77	8	65	296835	main	ends	reporting λέγοντες complete; accusation speech opens	λέγοντες	0	0
+77	8	70	296986	main	ends	reporting ἔλεγον complete; prayer quote opens	ἔλεγον	0	0
+77	8	72	297009	main	continues	ἀπὸ τῶν χρόνων continues	οὐρανοῦ	1	0
+77	8	75	297086	main	continues	articular infinitives continue: καὶ τοῦ ἀνακαλύψαι	σου	1	0
+77	8	77	297126	main	continues	infinitive chain continues: δοῦναι ἡμῖν τροφήν	Περσῶν	1	0
+77	8	79	297172	main	continues	λέγων ὅτι dangles; quotation spans boundary	ὅτι	1	0
+77	8	82	297235	main	ends	quoted prophecy completes; narration resumes next	αἰῶνος	1	0
+77	9	8	297585	main	continues	command sequence continues: καὶ ποιήσατε τὸ θέλημα	ἡμῶν	1	0
+77	9	12	297669	main	continues	elders and judges, until-clause continues	χρόνον	1	0
+77	9	43	298180	main	continues	parallel left-side list continues after δεξιῶν	δεξιῶν	0	0
+77	9	49	298294	main	ends	reporting clause complete; holy-day speech opens	πάντας	0	0
+77	9	54	298367	main	continues	causal ὅτι ἐνεφυσιώθησαν continues	μεγάλως	0	0
+80	1	1	317505	main	continues	temporal frame lacks verb; ᾠκοδόμησεν apodosis next	Ἐκβατάνοις	0	0
+80	1	7	317679	main	continues	address enumeration continues: καὶ τοὺς ἐν	παραλίας	0	0
+80	1	8	317697	main	continues	enumeration continues: καὶ πάντας τοὺς ἐν	Εσδρηλων	0	0
+80	1	9	317730	main	continues	ἕως τοῦ ἐλθεῖν continues	Γεσεμ	0	0
+80	2	4	318064	main	ends	εἶπεν complete; τάδε λέγει opens speech	αὐτόν	0	0
+80	2	5	318104	main	continues	order continues: καὶ ἐξελεύσῃ εἰς συνάντησιν	δύο	1	0
+80	2	17	318341	main	continues	provisions continue: καὶ ἐπισιτισμὸν παντὶ ἀνδρί	ἀριθμός	0	0
+80	3	1	318632	main	ends	reporting λέγοντες complete; ἰδοὺ speech opens	λέγοντες	0	0
+80	4	2	318890	main	continues	causal ὅτι προσφάτως continues	ἐταράχθησαν	0	0
+80	4	9	319073	main	continues	apposition continues: αὐτοὶ καὶ αἱ γυναῖκες	μεγάλῃ	0	0
+80	6	1	319912	main	ends	reporting clause complete; τίς εἶ speech opens	Μωαβ	0	0
+80	6	7	320114	main	continues	threat continues: καὶ οὐκ ἀπολῇ	ἀναβάσεων	1	0
+80	6	14	320293	main	continues	relative clause continues: οἳ ἦσαν ἐν	αὐτῶν	0	0
+80	6	18	320389	main	ends	ἐβόησαν λέγοντες complete; cry quote opens	λέγοντες	0	0
+80	7	8	320689	main	ends	reporting εἶπαν complete; ἀκουσάτω speech opens	εἶπαν	0	0
+80	7	12	320786	main	continues	διότι ἐκεῖθεν continues reasoning	ὄρους	1	0
+80	7	23	321132	main	ends	reporting clause complete; verdict speech opens	πρεσβυτέρων	0	0
+80	8	18	321884	main	continues	relative continues: ὧν χάριν ἐδόθησαν	ἡμέραις	1	0
+80	8	21	321947	main	continues	καὶ τὸν φόνον continues	ἡμῶν	1	0
+80	9	1	322333	main	ends	εἶπεν complete; prayer quote opens	εἶπεν	0	0
+80	9	6	322491	main	ends	κρίσις clause completes; ἰδοὺ γὰρ new sentence	προγνώσει	1	0
+80	10	1	322740	main	continues	verse is hanging temporal clause; apodosis ἀνέστη	ταῦτα	0	0
+80	10	7	322936	main	ends	εἶπαν αὐτῇ complete; blessing speech opens	αὐτῇ	0	0
+80	10	14	323129	main	ends	εἶπαν πρὸς αὐτήν complete; speech opens	αὐτήν	0	0
+80	11	20	323964	main	ends	reporting εἶπαν complete; comparison speech opens	εἶπαν	0	0
+80	13	4	324694	main	continues	prayer continues: ὅτι νῦν καιρὸς ἀντιλαβέσθαι	Ιερουσαλημ	1	0
+80	14	17	325615	main	ends	reporting ἐβόησεν complete; alarm speech opens	ἐβόησεν	0	0
+81	1	21	339780	main	continues	enumeration runs on; en_next 'as well as the table', καὶ τράπεζαν	αὐτῆς	0	0
+81	1	41	340118	main	continues	decree infinitive ἐγκαταλιπεῖν continues; en_next 'and that each'	ἕνα	0	0
+81	1	44	340170	main	continues	infinitive chain; en_next 'to forbid burnt offerings'	γῆς	0	0
+81	1	45	340185	main	continues	infinitive chain continues; en_next 'and to defile'	ἑορτὰς	0	0
+81	1	46	340190	main	continues	infinitive chain; en_next 'to build pagan altars'	ἁγίους	0	0
+81	1	47	340202	main	continues	infinitive chain; en_next 'to leave sons uncircumcised'	κοινὰ	0	0
+81	1	48	340217	main	continues	ὥστε ἐπιλαθέσθαι continues; en_next 'so that they would'	βεβηλώσει	0	0
+81	1	60	340403	main	continues	καὶ ἐκρέμασαν continues same decree-enforcement sentence	πρόσταγμα	0	0
+81	2	2	340482	main	continues	genealogy list continues: Simon called Thassi	Γαδδι	0	0
+81	2	3	340486	main	continues	genealogy list continues: Judas called Maccabeus	Θασσι	0	0
+81	2	4	340490	main	continues	genealogy list continues: Eleazar called Auaran	Μακκαβαῖος	0	0
+81	2	6	340509	main	continues	en_next 'and he said' joins; καὶ εἶπεν same sentence	Ιερουσαλημ	0	0
+81	2	19	340767	main	continues	speech conditional protasis; apodosis κἀγὼ καὶ υἱοί next	αὐτοῦ	1	0
+81	2	29	340924	main	continues	apposition runs on: sons, wives, livestock next verse	ἐκεῖ	0	0
+81	2	36	341043	main	continues	λέγοντες participle continues sentence into quoted speech	κρύφους	0	0
+81	2	45	341234	main	continues	καὶ περιέτεμον continues καί-chained narrative	βωμοὺς	0	0
+81	3	18	341899	main	continues	speech continues; ὅτι clause supplies reason next verse	ὀλίγοις	1	0
+81	3	32	342188	main	continues	infinitive τρέφειν continues Lysias-commission description	Αἰγύπτου	0	0
+81	3	34	342223	main	continues	infinitive ἀποστεῖλαι continues command enumeration	Ιερουσαλημ	0	0
+81	3	35	342246	main	continues	infinitive chain continues: settle foreigners, allot land	τόπου	0	0
+81	3	58	342715	main	continues	speech continues; ὅτι κρεῖσσον gives reason next verse	ἡμῶν	1	0
+81	4	1	342756	main	continues	ὥστε ἐπιβαλεῖν continues; en_next 'to attack the camp'	νυκτὸς	0	0
+81	4	3	342791	main	continues	ἕως ἔτι ἐσκορπισμέναι clause continues; en_next 'while'	Αμμαους	0	0
+81	5	25	344351	main	continues	en_next 'that many had been captured' continues report	Γαλααδίτιδι	0	0
+81	5	26	344375	main	continues	καί joins next report item: captured in rest of cities	μεγάλαι	0	0
+81	5	55	345029	main	continues	fronted temporal clause; main verb ἤκουσεν next verse	Πτολεμαίδος	0	0
+81	6	1	345294	main	continues	καὶ ἱερόν continues temple-description sentence	χρυσίῳ	0	0
+81	6	5	345381	main	continues	second ὅτι report item: καὶ ἐπορεύθη Λυσίας	Ιουδα	0	0
+81	6	6	345408	main	continues	καὶ καθεῖλον continues ὅτι-report (EN 'and that' next)	ἐξέκοψαν	0	0
+81	6	55	346404	main	continues	relative clause spans; main verb 'had returned' next verse	αὐτόν	0	0
+81	7	16	346886	main	continues	quotation apposed to λόγον; EN comma before quote	αὐτόν	0	0
+81	7	27	347122	main	continues	λέγων formula; quoted message begins next verse	λέγων	0	0
+81	7	36	347312	main	continues	καὶ εἶπον reporting clause; prayer quote begins next verse	εἶπον	0	0
+81	7	40	347382	main	continues	καὶ εἶπεν reporting clause; prayer begins next verse	εἶπεν	0	0
+81	8	2	347625	main	continues	καὶ ὅσα ἐποίησαν continues list of Galatian deeds	φόρον	0	0
+81	8	17	347990	main	continues	infinitive ἆραι continues purpose; en_next 'and to remove'	συμμαχίαν	0	0
+81	8	19	348025	main	continues	εἶπον letter text runs on inside open quote	εἶπον	0	0
+81	8	24	348124	main	continues	treaty conditional protasis; apodosis in next verse	αὐτῶν	1	0
+81	8	32	348283	main	ends	chapter end; treaty quote closes; stream text complete	ξηρᾶς	0	1
+81	9	20	348698	main	continues	καὶ εἶπον formula; lament quote begins next verse	εἶπον	0	0
+81	9	28	348820	main	continues	εἶπον τῷ Ιωναθαν; address-quote begins next verse	Ιωναθαν	0	0
+81	10	17	350040	main	continues	λέγων introduces letter; salutation begins next verse	λέγων	0	0
+81	10	22	350123	main	continues	καὶ εἶπεν formula; exclamation quote begins next verse	εἶπεν	0	0
+81	10	51	350774	main	continues	λέγων introduces letter; letter runs into next verse	λέγων	0	0
+81	10	52	350799	main	continues	letter continues: καὶ συνῆψα opens next verse	ἡμῶν	1	0
+81	10	53	350819	main	continues	EN comma joins 'kingdom, now let us establish'; καί-chain	αὐτοῦ	1	0
+81	10	69	351142	main	continues	λέγων formula; taunt quote begins next verse	λέγων	0	0
+81	10	72	351223	main	ends	EN period closes sentence inside open quote before 'Now'	αὐτῶν	1	0
+81	11	29	352108	main	continues	ἐχούσας τοῦτον introduces letter; letter next verse	τοῦτον	0	0
+81	11	49	352592	main	continues	λέγοντες formula; plea quote begins next verse	λέγοντες	0	0
+81	12	5	353166	main	continues	ἀντίγραφον construction spans into letter next verse	Σπαρτιάταις	0	0
+81	12	9	353244	main	continues	concessive clause; main verb ἐπειράθημεν next verse	ἡμῶν	1	0
+81	12	19	353416	main	continues	ἀντίγραφον construction spans into letter next verse	Ονια	0	0
+81	12	35	353708	main	continues	ἐβουλεύετο...οἰκοδομῆσαι; en_next 'raising walls' continues	Ιουδαίᾳ	0	0
+81	13	14	354355	main	continues	λέγων formula; envoys' message begins next verse	λέγων	0	0
+81	13	17	354417	main	continues	λέγοντες ὅτι participle clause continues next verse	λαὸν	0	0
+81	13	35	354759	main	continues	ἐπιστολὴν τοιαύτην introduces letter; text next verse	τοιαύτην	0	0
+81	14	17	355481	main	continues	subordinate 'that he controls' chain; main verb ἔγραψαν next	αὐτῇ	0	0
+81	14	27	355726	main	continues	decree date clause continues: gathering of priests next	ασαραμελ	1	0
+81	14	28	355742	main	continues	decree continues; ἐπεὶ clause opens next verse	ἡμῖν	1	0
+81	14	40	356072	main	continues	καὶ ὅτι report item continues inside open quote	ἐνδόξως	1	0
+81	14	41	356095	main	continues	decree infinities continue: καὶ τοῦ εἶναι next	πιστὸν	1	0
+81	14	42	356127	main	continues	decree continues; ὅπως μέλῃ clause opens next verse	ὀχυρωμάτων	1	0
+81	14	48	356252	main	continues	decree continues; δέ clause and en_next 'and that'	ἐπισήμῳ	1	0
+81	15	15	356569	main	continues	τάδε introduces letter; salutation begins next verse	τάδε	0	0
+81	15	22	356687	main	continues	circulation list continues: καὶ εἰς πάσας χώρας	Ἀρσάκῃ	0	0
+81	16	23	357668	main	continues	noun phrase lacks finite verb; ἰδοὺ comment clause next	αὐτοῦ	0	0
+82	1	24	358232	main	continues	prayer epithet chain continues: ὁ μόνος χορηγός next	χρηστός	1	0
+82	1	29	358318	main	ends	prayer completes 'as Moses said'; narration returns with δέ	Μωυσῆς	1	0
+82	2	1	358444	main	continues	καὶ ὡς ἐνετείλατο continues ἀναγραφή report	σεσήμανται	0	0
+82	2	4	358524	main	continues	when-clause; main clause καὶ ἐλθὼν Ιερεμιας next	κληρονομίαν	0	0
+82	2	17	358776	main	continues	καθὼς ἐπηγγείλατο continues hope statement	ἁγιασμόν	0	0
+82	2	19	358834	main	continues	fronted topic list continues: καὶ τοὺς πολέμους	ἐγκαινισμὸν	0	0
+82	2	20	358847	main	continues	topic list continues: appearances from sky next	πολέμους	0	0
+82	2	21	358871	main	continues	infinitive chain continues: τὸ περιβόητον next	διώκειν	0	0
+82	2	22	358898	main	continues	huge fronted chain; main clause ἃ ὑπὸ Ἰάσωνος next	αὐτοῖς	0	0
+82	2	24	358933	main	continues	causal clause; main verb ἐφροντίσαμεν next verse	ὕλης	0	0
+82	2	26	358970	main	continues	καθάπερ comparison continues; en_next 'just as not easy'	πρᾶγμα	0	0
+82	2	27	358991	main	continues	infinitive τὸ διακριβοῦν continues next verse	ὑποίσομεν	0	0
+82	3	1	359111	main	continues	because-clause; main verb συνέβαινεν next verse	μισοπονηρίαν	0	0
+82	3	2	359126	main	continues	ὥστε καὶ Σέλευκον continues result clause	δοξάζειν	0	0
+82	3	5	359187	main	continues	καὶ προσήγγειλεν continues main narrative	στρατηγὸν	0	0
+82	3	10	359321	main	continues	δέ continues itemization: some belonged Hyrkanos	ὀρφανῶν	0	0
+82	3	37	359901	main	continues	ἔφησεν reporting clause; speech begins next verse	ἔφησεν	0	0
+82	4	4	360045	main	continues	saw-that chain; main clause 'so he traveled' next verse	Σιμωνος	0	0
+82	4	18	360327	main	continues	genitive absolutes fronted; main verb ἀπέστειλεν next	παρόντος	0	0
+82	5	2	361088	main	continues	apparition list continues: καὶ ἴλας ἵππων next	σπασμοὺς	0	0
+82	5	22	361566	main	continues	overseer list continues: ἐν δὲ Γαριζιν next	καταστήσαντος	0	0
+82	6	1	361719	main	continues	infinitive chain continues: μολῦναι δὲ next	πολιτεύεσθαι	0	0
+82	6	8	361848	main	continues	infinitive chain continues: τοὺς δὲ μὴ προαιρουμένους	σπλαγχνίζειν	0	0
+82	6	14	361984	main	continues	ἔκρινεν εἶναι completed by ἵνα clause next verse	εἶναι	0	0
+82	6	21	362129	main	continues	urging completes in ἵνα τοῦτο πράξας next verse	κρεῶν	0	0
+82	6	24	362204	main	continues	speech continues; καὶ αὐτοὶ διὰ τὴν next	ἀλλοφυλισμὸν	1	0
+82	6	27	362260	main	continues	speech sentence continues: to-the-young example next	φανήσομαι	1	0
+82	7	5	362477	main	continues	λέγοντας οὕτως; mother's speech begins next verse	οὕτως	0	0
+82	7	6	362504	main	ends	Deut quote completes; next verse genitive absolute	παρακληθήσεται	0	0
+82	7	10	362603	main	continues	EN tail incomplete; and said nobly follows	προέτεινεν	0	0
+82	7	21	362808	main	ends	reporting clause complete; direct speech next verse	αὐτούς	0	0
+82	7	37	363182	main	continues	purpose clause runs on: and that in me	ἐστιν	1	0
+82	8	2	363296	main	continues	infinitive list continues: to pity the city	βεβηλωθέντα	0	0
+82	8	3	363313	main	continues	infinitive list continues: remember the infants	εἰσακοῦσαι	0	0
+82	8	16	363603	main	continues	participle chain continues: keeping before their eyes	γενναίως	0	0
+82	8	19	363678	main	continues	parallel example continues: and the battle in Babylonia	ἀπώλοντο	0	0
+82	8	34	364018	main	continues	main verb follows next verse (was humbled)	ἀγαγὼν	0	0
+82	9	5	364225	main	continues	EN sentence completes next verse (most justly)	βάσανοι	0	0
+82	9	13	364413	main	continues	indirect speech object spans following verses	λέγων	0	0
+82	9	18	364522	main	ends	letter intro complete; independent letter follows	οὕτως	0	0
+82	9	20	364555	main	continues	main verb follows (fondly remembered)	ἔχων	1	0
+82	9	21	364582	main	continues	participle continues: not giving up on condition	ἀσφαλείας	1	0
+82	9	23	364611	main	continues	purpose clause hina continues next verse	διαδεξάμενον	1	0
+82	9	24	364632	main	continues	apodosis I have appointed closes same period next verse	ἐπιταράσσωνται	1	0
+82	11	2	365595	main	continues	parallel infinitive continues (make temple pay tribute)	ποιήσειν	0	0
+82	11	30	366112	main	continues	letter infinitive continues (for the Judeans to use)	ἀδείας	1	0
+82	12	5	366341	main	continues	participle chain; sentence main verb follows	ἀνδράσιν	0	0
+82	12	8	366397	main	continues	main verb follows (he attacked by night)	Ιουδαίοις	0	0
+82	13	1	367266	main	continues	enumeration continues: and with him Lysias	Ιουδαίαν	0	0
+82	13	10	367469	main	continues	second infinitive clause follows (not to let)	μέλλουσιν	0	0
+82	14	1	367803	main	continues	infinitive continues (had taken control of country)	στόλου	0	0
+82	14	5	367900	main	ends	replied: complete; answer speech next verse	ἔφη	0	0
+82	14	12	368022	main	continues	orders follow as infinitives next verse	ἐξαπέστειλεν	0	0
+82	14	34	368473	main	ends	saying: complete; prayer independent next verse	λέγοντες	0	0
+82	15	15	369046	main	ends	he said: complete; command quote next verse	τάδε	0	0
+83	2	1	370274	main	ends	prayer intro complete; invocation speech next verse	τοιαύτην	0	0
+83	2	17	370606	main	ends	petition complete in verse; direct quote independent	λέγοντες	1	0
+83	2	18	370618	main	ends	quote completes at boundary; new imperative follows	προσοχθισμάτων	1	0
+83	2	27	370815	main	continues	inscription content clauses follow	γραφὴν	0	0
+83	2	28	370842	main	continues	enumeration continues: those registered be branded	μεταστῆσαι	0	0
+83	3	11	371214	main	ends	letter intro complete; letter text next verse	τήνδε	0	0
+83	3	24	371508	main	continues	purpose clause; main verb we have ordered next verse	πολεμίους	1	0
+83	4	17	372116	main	continues	concessive continuation (even though most still present)	πληθὺν	0	0
+83	4	19	372160	main	continues	convinced of this; proof content follows	πιστωθῆναι	0	0
+83	5	7	372335	main	continues	begging + infinitive object follows	δεόμενοι	0	0
+83	5	30	372809	main	ends	he said: complete; threat speech next verse	εἶπεν	0	0
+83	5	39	372958	main	ends	they said: complete; rebuttal speech next verse	τάδε	0	0
+83	5	42	373036	main	continues	oath content continues (and that he would march)	ᾐκισμένους	0	0
+83	6	1	373301	main	ends	prayed like this: complete; address next verse	τάδε	0	0
+83	6	2	373312	main	continues	vocative plus participle; main imperative follows	κτίσιν	1	0
+83	6	11	373513	main	ends	quote closes in verse; But you opens new clause	αὐτούς	1	0
+83	6	23	373747	main	ends	threatened his friends: complete; speech next verse	λέγων	0	0
+83	7	3	374218	main	continues	claiming-participle completes next verse	τιμωρίαις	1	0
+83	7	10	374415	main	continues	arguing-participle completes next verse	κολάσεως	0	0
+83	7	20	374655	main	continues	and holding greater authority continues	ἰδίαν	0	0
+84	1	3	374764	main	continues	conditional; apodosis (it is also seen) follows	ἐπιθυμίας	0	0
+84	3	20	376111	main	ends	hoste infinitives complete; new subject+verb next verse	ἀποδέχεσθαι	0	0
+84	4	2	376167	main	ends	he said: complete; embassy speech next verse	ἔλεγεν	0	0
+84	4	16	376451	main	continues	because-clause of agreement follows	ἀρχιερέα	0	0
+84	4	19	376483	main	continues	so that-clause follows (gymnasium, temple care)	παρανομίαν	0	0
+84	4	24	376578	main	continues	so much so that-clause follows (women hurled down)	καταλυομένας	0	0
+84	5	5	376698	main	ends	he said: complete; address quote next verse	ἔφη	0	0
+84	5	15	376867	main	ends	like this: complete; speech next verse	οὕτως	0	0
+84	5	29	377068	main	continues	concessive not-even-if clause completes next verse	παρήσω	1	0
+84	6	12	377343	main	continues	men/de parallel continues (partly out of sympathy)	αὐτοῦ	0	0
+84	6	13	377362	main	ends	said: complete; question quote next verse	ἔλεγον	0	0
+84	6	16	377394	main	ends	cried out: complete; speech quote next verse	ἀνεβόησεν	0	0
+84	6	20	377454	main	continues	parallel infinitive continues (despised by tyrant)	δειλίᾳ	1	0
+84	6	26	377542	main	ends	he said: complete; prayer quote next verse	εἶπεν	0	0
+84	7	1	377695	main	continues	participle chain continues (and tortured by threats)	πελάγει	0	0
+84	7	2	377707	main	continues	main verb follows (in no way turned tillers)	τρικυμίαις	0	0
+84	7	11	377872	main	continues	just as protasis; so-apodosis spans boundary	ἄγγελον	0	0
+84	7	13	377906	main	continues	instrument phrase continues (in his spirit)	ἀνενέασεν	0	0
+84	7	18	377986	main	continues	believing-participle completes next verse	παθῶν	0	0
+84	7	21	378028	main	continues	and knows-participle follows	θεῷ	0	0
+84	8	4	378157	main	ends	he said: complete; speech next verse	ἔφη	0	0
+84	8	13	378338	main	ends	said: complete; mockery speech next verse	ἔφη	0	0
+84	8	29	378551	main	ends	chapter end closes period; quote follows next chapter	εἶπον	0	1
+84	9	14	378776	main	ends	spoke out in reproach:; speech next verse	λέγων	0	0
+84	9	22	378915	main	continues	saying-participle in next verse spans boundary	στρέβλας	0	0
+84	9	28	379033	main	ends	he said: complete; exclamation quote next verse	ἔλεγεν	0	0
+84	9	29	379048	main	continues	said to the tyrant precedes its speech; EN comma	τύραννον	0	0
+84	10	9	379224	main	ends	he said: complete; speech next verse	ἔφη	0	0
+84	10	12	379254	main	ends	saying: complete; warning speech next verse	λέγοντες	0	0
+84	11	1	379398	main	ends	said: complete; defiant speech next verse	λέγων	0	0
+84	11	11	379506	main	continues	main verb follows (he said unwillingly)	ἀγχόμενος	0	0
+84	11	13	379544	main	ends	he said: complete; reply quote next verse	ἔφη	0	0
+84	11	17	379585	main	continues	where-clause continues (on the wheel stretched)	τροχόν	0	0
+84	12	2	379748	main	ends	tried to encourage him:; speech next verse	λέγων	0	0
+84	12	7	379821	main	continues	temporal clause hangs; main clause he said follows	ὕστερον	0	0
+84	12	10	379850	main	continues	no main verb in verse; and said follows	τηγάνων	0	0
+84	12	15	379945	main	ends	he said: complete; quote next verse	ἔφη	0	0
+84	13	6	380077	main	continues	just as protasis; so-apodosis spans boundary	ὅρμον	0	0
+84	13	8	380101	main	ends	saying: complete; chorus speech next verse	λέγοντες	0	0
+84	13	19	380274	main	continues	where-clause continues (in which brothers lived)	γαστρός	0	0
+84	13	20	380299	main	continues	parallel participles continue (born at intervals)	τελεσφορηθέντες	0	0
+84	13	21	380317	main	continues	and they grow clause continues	ψυχαί	0	0
+84	14	7	380531	main	continues	just as comparison; so-clause spans boundary	εὐσέβειαν	0	0
+84	14	18	380734	main	continues	since even bees clause continues	συμπάθειαν	0	0
+84	15	6	380871	main	continues	and through birth pangs continues	φιλοστοργίαν	0	0
+84	15	25	381224	main	continues	participial chain; main clause holding two votes follows	στρέβλας	0	0
+84	15	26	381234	main	continues	main verb follows (she did not acknowledge salvation)	τέκνων	0	0
+84	15	31	381292	main	continues	just as Noah comparison; so-you clause spans	κλύδωνας	0	0
+84	16	5	381427	main	continues	εἶπεν speech frame spans; quote opens next verse	εἶπεν	0	0
+84	16	15	381592	main	continues	ἔλεγες speech frame spans; quote opens next verse	φωνῇ	0	0
+84	17	8	381929	main	ends	frame clause complete; colon introduces independent epitaph quote	λεγόμενα	0	0
+84	17	20	382090	main	continues	parallel articular infinitives continue causal series	ἐπικρατῆσαι	0	0
+84	18	1	382184	main	continues	γινώσκοντες participle continues imperative sentence	εὐσεβεῖτε	0	0
+84	18	6	382288	main	ends	narrative frame clause closes; quoted monologue opens fresh	τέκνοις	0	0
+84	18	14	382422	main	ends	Isaiah quote completes; next verse returns to narration	σε	1	0
+84	18	15	382433	main	ends	psalm quote completes; new citation sentence follows	δικαίων	1	0
+84	18	16	382446	main	ends	Solomon quote completes; new citation sentence follows	θέλημα	1	0
+84	18	17	382458	main	ends	Ezekiel quote completes; narration resumes next verse	ταῦτα	1	0
+84	18	18	382469	main	continues	which-says frame precedes quote opened next verse	λέγουσαν	1	0
+84	18	19	382483	main	ends	Moses quote completes; narration resumes	ἡμερῶν	0	0
+84	18	23	382561	main	continues	relative ᾧ continues doxology across boundary	θεοῦ	0	0
+87	1	9	460272	main	continues	poured-out complement chain continues across boundary	αὐτοῦ	0	0
+87	3	3	460794	main	continues	comma + καί joins parallel maxim halves	ἁμαρτίας	0	0
+87	11	12	463715	main	continues	verb chain continues (and lifted their head)	αὐτοῦ	0	0
+87	11	18	463762	main	continues	colon content elaborated in next verse (ἐν τῷ εἰπεῖν)	αὐτοῦ	0	0
+87	23	2	467684	main	continues	comma; subordinate clause chain continues	αὐτῶν	0	0
+87	35	19	472151	main	continues	ἕως until-chain continues	αὐτοῖς	0	0
+87	35	20	472161	main	continues	ἕως until-chain continues	ἐκδίκησιν	0	0
+87	35	21	472169	main	continues	ἕως until-chain continues	συντρίψει	0	0
+87	35	22	472185	main	continues	ἕως κρίνᾳ until-chain continues	αὐτῶν	0	0
+87	37	8	472616	main	continues	cast-lot clause hangs; and-say-to-you continues	κλῆρον	0	0
+87	39	15	473709	main	continues	what-you-shall-say frame precedes quote next verse	ἐξομολογήσει	0	0
+87	40	3	474046	main	continues	parallel ἀπό from/to chain continues	σποδῷ	0	0
+87	40	8	474127	main	continues	colon introduces nominal list continuing sentence	ταῦτα	0	0
+87	41	17	474636	main	continues	ἀπό item list continues	ψεύδους	0	0
+87	41	18	474649	main	continues	ἀπό item list continues	ἀνομίας	0	0
+87	41	19	474662	main	continues	ἀπό item list continues	κλοπῆς	0	0
+87	41	20	474673	main	continues	ἀπό item list continues	ἄρτοις	0	0
+87	41	21	474683	main	continues	ἀπό item list continues	σιωπῆς	0	0
+87	41	22	474692	main	continues	ἀπό item list continues	συγγενοῦς	0	0
+87	41	23	474702	main	continues	ἀπό item list continues	ὑπάνδρου	0	0
+87	41	24	474713	main	continues	ἀπό item list continues	αὐτῆς	0	0
+87	41	25	474724	main	continues	ἀπό item list continues into next verse	ὀνείδιζε	0	0
+87	42	1	474754	main	continues	be-ashamed list continues into next verse	ἁμαρτάνειν	0	0
+87	50	6	477785	main	continues	ὡς simile enumeration continues	ἡμέραις	0	0
+87	50	7	477798	main	continues	ὡς simile enumeration continues	δόξης	0	0
+87	50	8	477815	main	continues	ὡς simile enumeration continues	θέρους	0	0
+87	50	9	477829	main	continues	ὡς simile enumeration continues	πολυτελεῖ	0	0
+87	50	25	478097	main	continues	colon introduces appositive nation list	ἔθνος	0	0
+87	51	2	478205	main	continues	redeemed-me clause; dependents continue next verse	με	0	0
+87	51	3	478228	main	continues	ἀπό item list continues	ἔσχον	0	0
+87	51	4	478239	main	continues	ἀπό item list continues	ἐξέκαυσα	0	0
+87	51	5	478250	main	continues	ἀπό item list continues	ψευδοῦς	0	0
+88	1	1	332181	alternate	continues	genealogy continues; relative ὅς opens next verse	Νεφθαλιμ	0	0
+88	1	11	326937	main	continues	guarded-soul clause hangs; because continues	φαγεῖν	0	0
+88	1	12	332569	alternate	continues	temporal clause; apodosis in next verse	μου	0	0
+88	3	1	327521	main	continues	λέγων quotative precedes prayer quote	λέγων	0	0
+88	3	7	327698	main	continues	insult clause hangs; ὅτι reason clause continues	αὐτῆς	0	0
+88	3	7	333589	alternate	continues	insult clause hangs; reason clause continues	ἑαυτῆς	0	0
+88	4	6	334112	alternate	continues	prosper clause hangs; καὶ continuation completes	αὐτῶν	1	0
+88	6	10	329157	main	continues	temporal clause; main clause next verse	Ραγη	0	0
+88	6	10	335251	alternate	continues	temporal clause; main clause next verse	Ἐκβάτανα	0	0
+88	7	16	329816	main	continues	said frame precedes quote opened next verse	αὐτῇ	0	0
+88	7	16	336201	alternate	continues	said frame precedes quote opened next verse	αὐτῇ	0	0
+88	8	6	329967	main	ends	quoted command closes; fresh καὶ νῦν sentence follows	αὐτῷ	1	0
+88	8	6	336401	alternate	ends	quoted command closes; fresh καὶ νῦν sentence follows	αὐτῷ	1	0
+88	8	11	336471	alternate	continues	called-his-wife clause hangs; and-said continues	αὐτοῦ	0	0
+88	9	1	330210	main	continues	said reporting frame precedes quote	αὐτῷ	0	0
+88	9	1	336719	alternate	continues	said reporting frame precedes quote	αὐτῷ	0	0
+88	10	1	330312	main	continues	temporal clause; he-said apodosis next verse	ἤρχοντο	0	0
+88	10	4	330344	main	continues	said frame precedes quote opened next verse	εἶπεν	0	0
+88	10	4	336981	alternate	continues	said frame precedes quote opened next verse	εἶπεν	0	0
+88	11	1	330597	main	continues	Raphael-said frame precedes quote	Τωβιαν	0	0
+88	11	1	337399	alternate	continues	Raphael-said frame precedes quote	Ραφαηλ	0	0
+88	11	13	330777	main	continues	said frame precedes quote opened next verse	εἶπεν	0	0
+88	12	2	330951	main	continues	quoted speech continues into next verse	ἐνήνοχα	1	0
+88	12	11	338090	alternate	ends	quoted maxim closes; fresh sentence follows	ἐνδόξως	1	0
+88	13	1	331317	main	continues	said frame precedes prayer quote	εἶπεν	0	0
+88	13	1	338280	alternate	continues	he-said frame precedes prayer quote	εἶπεν	0	0
+88	13	18	331723	main	ends	doxology quote completes; chapter/paragraph break	αἰῶνας	0	1
+88	14	3	338800	alternate	continues	quoted command continues into next verse	σου	1	0
+89	1	1	453035	main	continues	seek-him clause hangs; ὅτι continues	αὐτόν	0	0
+89	1	12	453206	main	continues	comma; ὅτι cause clause continues	ὑμῶν	0	0
+89	2	14	453509	main	continues	even-to-look clause hangs; ὅτι continues	βλεπόμενος	1	0
+89	2	21	453603	main	continues	blinded clause; καὶ continuation follows	αὐτῶν	0	0
+89	2	23	453632	main	continues	image clause completes; δὲ continues period	αὐτόν	0	0
+89	3	2	453671	main	continues	misfortune clause; parallel item continues	αὐτῶν	0	0
+89	4	14	454106	main	continues	take-to-heart clause hangs; ὅτι continues	τοιοῦτο	0	0
+89	5	3	454251	main	continues	they-will-say frame precedes quote	ἐροῦσιν	0	0
+89	6	17	454807	main	continues	parallel is-clause chain continues	ἀγάπη	0	0
+89	6	18	454817	main	continues	parallel is-clause chain continues	ἀφθαρσίας	0	0
+89	7	1	454921	main	continues	carved-as-flesh clause; dependents follow	σὰρξ	0	0
+89	7	17	455152	main	continues	to-know object list continues	στοιχείων	0	0
+89	7	18	455163	main	continues	to-know object list continues	καιρῶν	0	0
+89	7	19	455168	main	continues	to-know object list continues	θέσεις	0	0
+89	7	20	455183	main	continues	list predicate (finite verb) arrives next verse	ῥιζῶν	0	0
+89	7	22	455214	main	continues	spirit attribute list continues	ὀξύ	0	0
+89	7	29	455330	main	continues	γάρ clause continues comparison period	προτέρα	0	0
+89	8	17	455593	main	continues	in-X parallel chains continue	σοφίας	0	0
+89	8	21	455676	main	continues	εἶπεν frame precedes chapter-opening prayer	μου	0	1
+89	9	1	455689	main	continues	vocative + relative clause; no verb yet	σου	1	0
+89	9	2	455702	main	continues	participle chain continues	κτισμάτων	1	0
+89	9	3	455716	main	continues	participle chain; δός apodosis follows	κρίνῃ	1	0
+89	10	1	455992	main	continues	enclitic τε continues enumeration; en comma	ἰδίου	0	0
+89	10	6	456052	main	continues	relative genitive ἧς opens next verse clause	Πενταπόλεως	0	0
+89	11	6	456355	main	continues	prepositional εἰς ἔλεγχον continues sentence	ταραχθέντος	0	0
+89	11	7	456364	main	continues	participle δείξας attaches to ἔδωκας	ἀνελπίστως	0	0
+89	11	15	456469	main	continues	ἵνα γνῶσιν purpose clause continues	ἐκδίκησιν	0	0
+89	11	17	456500	main	continues	alternative ἢ νεοκτίστους enumeration continues	λέοντας	0	0
+89	11	18	456520	main	continues	relative ὧν οὐ μόνον continues	ἀστράπτοντας	0	0
+89	12	3	456680	main	continues	object hangs; participle μισήσας next verse	γῆς	0	0
+89	12	4	456690	main	continues	enumeration of crimes continues	ἀνοσίους	0	0
+89	12	5	456705	main	continues	καὶ αὐθέντας continues enumeration	θιάσου	0	0
+89	12	6	456716	main	continues	ἵνα purpose clause continues apodosis	ἡμῶν	0	0
+89	12	8	456746	main	continues	participle οὐκ ἀδυνατῶν continues sentence	ἐξολεθρεύσωσιν	0	0
+89	12	13	456854	main	continues	οὔτε βασιλεύς coordinates argument; en comma	ἔκρινας	0	0
+89	12	20	456980	main	continues	participial chain; apodosis ἔκρινας next verse	κακίας	0	0
+89	13	11	457302	main	continues	en comma; δέ-resumption continues period	ζωῆς	0	0
+89	13	12	457312	main	continues	clause complete but τὸ δὲ continues period	ἐνεπλήσθη	0	0
+89	13	13	457340	main	continues	alternative ἢ ζῴῳ continues	ἀνθρώπου	0	0
+89	14	3	457490	main	continues	participle δεικνὺς continues	ἀσφαλῆ	0	0
+89	14	23	457823	main	continues	οὔτε...οὔτε clause continues	ἄγοντες	0	0
+89	14	25	457853	main	continues	noun enumeration list continues unchanged	ἐπιορκία	0	0
+89	15	4	457998	main	continues	relative ὧν ὄψις continues	διηλλαγμένοις	0	0
+89	15	10	458137	main	continues	causal ὅτι ἠγνόησεν continues	αὐτοῦ	0	0
+89	15	14	458202	main	continues	causal ὅτι clause continues	αὐτόν	0	0
+89	16	2	458335	main	continues	ἵνα purpose clause continues	ὀρτυγομήτραν	0	0
+89	16	25	458751	main	continues	ἵνα purpose clause continues	θέλησιν	0	0
+89	16	27	458788	main	continues	purpose ὅπως belongs to same sentence	ἐτήκετο	0	0
+89	17	13	459021	main	continues	μέν/δέ clause pair continues period	κοιμώμενοι	0	0
+89	17	17	459100	main	continues	ἢ enumeration of stimuli continues	πετρῶν	0	0
+89	18	1	459168	main	continues	ὅτι δ᾿ clause continues	ἐμακάριζον	0	0
+89	18	14	459386	main	continues	temporal participles; apodosis ὁ λόγος next verse	μεσαζούσης	0	0
+89	19	1	459599	main	continues	τὰ μέλλοντα completed by ὅτι clause	μέλλοντα	0	0
+89	19	4	459656	main	continues	καὶ ὁ μὲν λαός coordinates the ἵνα clauses	κόλασιν	0	0
+89	19	7	459713	main	continues	relative δι᾿ οὗ continues	βιαίου	0	0
+90	2	33	479245	main	continues	articular infinitive τοῦ διαστεῖλαι continues	κρίματος	0	0
+90	2	34	479261	main	continues	coordinated infinitive καὶ ἐλεῆσαι continues	αὐτῶν	0	0
+90	11	5	481496	main	continues	ἵνα purpose clause continues	θεός	0	0
+90	14	1	481855	main	continues	dative participle τοῖς πορευομένοις continues	αὐτοῦ	0	0
+90	15	4	482064	main	continues	temporal ὅταν clause continues	αὐτοῦ	0	0
+90	18	6	483434	main	continues	phrase ὑπὸ ῥάβδον παιδείας hangs onward	ἐρχομένῃ	0	0
+90	18	7	483450	main	continues	infinitive κατευθῦναι continues	ἰσχύος	0	0
+91	2	26	418283	main	continues	εἰ μὴ condition continues spoken quote	αὐτῶν	1	0
+91	2	27	418309	main	ends	quoted boast completes; narration resumes next verse	πάντα	1	0
+91	2	37	418461	main	continues	relative ὧν τὸ στέαρ continues inside quote	αὐτοῖς	1	0
+91	2	40	418531	main	continues	ὅτι clause explicates oath, same sentence	αἰῶνα	1	0
+91	7	35	419789	main	continues	relative οἷς ἐλάλησας continues	σου	0	0
+91	9	46	420516	main	continues	καὶ ἠγαλλίασεν coordinates within Magnificat	κύριον	0	0
+91	9	47	420527	main	continues	causal ὅτι ἐπέβλεψεν continues	μου	0	0
+91	9	48	420545	main	continues	causal ὅτι clause continues	γενεαί	0	0
+91	9	49	420556	main	continues	καὶ τὸ ἔλεος continues	αὐτοῦ	0	0
+91	9	54	420597	main	continues	comparative καθὼς clause continues	ἐλέους	0	0
+91	9	68	420627	main	continues	καὶ ἤγειρεν same-subject coordination, despite paragraph	αὐτοῦ	0	0
+91	9	69	420639	main	continues	comparative καθὼς clause continues	αὐτοῦ	0	0
+91	9	70	420650	main	continues	σωτηρίαν appositional accusative continues	αὐτοῦ	0	0
+91	9	71	420661	main	continues	infinitive ποιῆσαι ἔλεος continues	ἡμᾶς	0	0
+91	9	72	420672	main	continues	relative object ὅρκον ὃν continues	αὐτοῦ	0	0
+91	9	73	420680	main	continues	articular infinitive τοῦ δοῦναι continues	ἡμῶν	0	0
+91	9	74	420690	main	continues	no finite verb yet; infinitive λατρεύειν continues	ῥυσθέντας	0	0
+91	9	76	420717	main	continues	articular infinitive τοῦ δοῦναι continues	αὐτοῦ	0	0
+91	9	77	420728	main	continues	prepositional διὰ σπλάγχνα continues	ἡμῶν	0	0
+91	9	78	420740	main	continues	infinitive ἐπιφᾶναι continues	ὕψους	0	0
+91	11	14	421070	main	continues	relative ὃς ἐξείλατό με continues	κύριον	0	0
+91	12	1	421191	main	continues	participle ὁ ποιήσας continues vocative address	δικαίου	0	0
+91	12	2	421203	main	continues	participle ὁ πεδήσας continues	αὐτῶν	0	0
+91	12	3	421224	main	continues	relative ὃν πάντα φρίττει continues	σου	0	0
+91	12	4	421233	main	continues	causal ὅτι clause continues	σου	0	0
+91	12	5	421249	main	continues	enclitic τε continues	σου	0	0
+91	12	6	421258	main	continues	causal ὅτι σὺ εἶ continues acclamation	σου	0	0
+91	12	8	421299	main	continues	causal ὅτι ἥμαρτον continues confession	ἁμαρτωλῷ	0	0
+91	12	14	421434	main	continues	καὶ αἰνέσω coordinates	σου	0	0
+91	13	29	421476	main	continues	causal ὅτι εἶδον continues	εἰρήνῃ	0	0
+91	13	30	421484	main	continues	relative ὃ ἡτοίμασας continues	σου	0	0
+91	13	31	421491	main	continues	appositional φῶς continues	λαῶν	0	0
+91	14	1	421506	main	continues	καὶ ἐπὶ γῆς εἰρήνη same Gloria sentence	θεῷ	0	0
+91	14	2	421510	main	continues	constituent ἐν ἀνθρώποις εὐδοκία completes after	εἰρήνη	0	0
+91	14	8	421523	main	continues	διὰ τὴν μεγάλην σου phrase continues	σοι	0	0
+91	14	10	421530	main	continues	vocative chain continues	βασιλεῦ	0	0
+91	14	11	421531	main	continues	vocative chain continues	ἐπουράνιε	0	0
+91	14	12	421534	main	continues	vocative chain continues	παντοκράτωρ	0	0
+91	14	13	421537	main	continues	vocative chain continues	μονογενὴ	0	0
+91	14	14	421539	main	continues	vocative chain continues	Χριστὲ	0	0
+91	14	16	421545	main	continues	vocative apposition chain continues	θεός	0	0
+91	14	17	421549	main	continues	vocative apposition chain continues	θεοῦ	0	0
+91	14	18	421553	main	continues	participle ὁ αἴρων continues; verb follows	πατρός	0	0
+91	14	19	421559	main	continues	imperative ἐλέησον comes next verse	κόσμου	0	0
+91	14	21	421567	main	continues	imperative πρόσδεξαι comes next verse	κόσμου	0	0
+91	14	23	421577	main	continues	imperative ἐλέησον comes next verse	πατρός	0	0
+91	14	24	421579	main	continues	causal ὅτι σὺ εἶ μόνος continues	ἡμᾶς	0	0
+91	14	26	421588	main	continues	apposition Ἰησοῦς Χριστός continues	κύριος	0	0
+91	14	27	421590	main	continues	doxology εἰς δόξαν completes after	Χριστός	0	0
+91	14	29	421600	main	continues	καὶ αἰνέσω coordinates	σε	0	0
+91	14	30	421608	main	continues	καὶ εἰς τὸν αἰῶνα continues	αἰῶνα	0	0
+91	14	32	421620	main	continues	infinitive φυλαχθῆναι continues	ταύτην	0	0
+91	14	34	421631	main	continues	adjective καὶ αἰνετὸν hangs; completes next	ἡμῶν	0	0
+91	14	43	421703	main	continues	second causal ὅτι clause coordinates	μου	0	0

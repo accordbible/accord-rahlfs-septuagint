@@ -1,0 +1,64 @@
+Ref	Stream	WordID	Action	Before	After	Basis
+2:38:12	main	56053	mark restored	''	'.'	EN sentence 1 ends 'he will pour' (wl56052); chain effect of tail-1 move wrongly dotted αὐτοῖς instead; corroborated dot restored at its adopted position
+2:38:12	main	56054	mark+cap	'.' on 'αὐτοῖς'	',' on 'Αὐτοῖς'	EN sentence 2 'He made them of gold' begins at 'them' = αὐτοῖς; etnachta pause restored mid-sentence; sentence-initial capital
+2:38:12	main	56055	cap	'Χρυσᾶ'	'χρυσᾶ'	mid-sentence after αὐτοῖς pause
+1:32:30	main	20293	mark moved	';' on 'ὄνομά'	''	EN 'my name?' — possessive μου trails; question mark one word short
+1:32:30	main	20294	mark+cap	'' on 'Μου'	';' on 'μου'	receives the moved question mark; mid-sentence lowercase
+1:32:30	main	20296	mark dropped	'.' on 'ηὐλόγησεν'	''	EN 'And he blessed him there.]' one sentence; real end at ἐκεῖ (existing '.')
+1:32:30	main	20297	cap	'Αὐτὸν'	'αὐτὸν'	mid-sentence
+1:32:30	main	20295	cap	'καὶ'	'Καὶ'	sentence-initial after moved ';'
+2:25:9	main	47311	mark moved	'.' on 'σκευῶν'	''	EN 'all its furnishings.' — possessive αὐτῆς trails; dot one word short
+2:25:9	main	47312	mark+cap	'' on 'Αὐτῆς'	'.' on 'αὐτῆς'	receives the moved dot; mid-sentence lowercase
+2:25:9	main	47313	cap	'οὕτω'	'Οὕτω'	sentence-initial after moved '.'
+35:2:19	main	497852	mark	'·' on 'ὑψώθητι'	'!'	EN quote 'Be lifted high!' ends the Woe-sentence here
+35:2:19	main	497853	mark+cap	'!' on 'καὶ'	'' on 'Καὶ'	exclam was misplaced on 'and'; sentence-initial capital after new boundary
+35:2:19	main	497854	cap	'Αὐτό'	'αὐτό'	mid-sentence
+35:2:19	main	497856	mark	',' on 'φαντασία'	'.'	EN 'an illusion.]' sentence end
+35:2:19	main	497857	cap	'τοῦτο'	'Τοῦτο'	sentence-initial after moved '.'
+84:10:19	main	379353	mark dropped	'.' on 'ἡ'	''	article split from γλῶσσα; EN sentence 1 ends 'my tongue is stretched out'
+84:10:19	main	379354	mark+cap	'' on 'Γλῶσσα'	'.' on 'γλῶσσα'	true end of EN sentence 1; mid-sentence lowercase
+84:10:19	main	379355	cap	'τέμνε'	'Τέμνε'	sentence-initial (EN 'Cut!'); its '!' retained
+88:10:7	main	330374	mark dropped	'.' on 'τὸ'	''	article split from παιδίον
+88:10:7	main	330376	mark	'' on 'μου'	'.'	EN 'My child has perished.]' — possessive trails; true boundary
+88:10:7	main	330377	cap	'καὶ'	'Καὶ'	sentence-initial after new '.'
+88:10:7	main	330373	cap	'ἀπώλετο' (demoted in first pass, corrected back)	'Ἀπώλετο'	sentence-initial after 'Μὴ πλάνα με.'
+88:10:7	main	330375	cap	'Παιδίον'	'παιδίον'	mid-sentence
+88:10:7	alternate	337039	mark dropped	'!' on 'με'	''	mid-phrase μή με πλάνα; boundary after πλάνα already '.'
+88:10:7	alternate	337042	mark dropped	'.' on 'τὸ'	''	article split from παιδίον
+88:10:7	alternate	337044	mark	'' on 'μου'	'.'	true boundary of 'ἀπώλετο τὸ παιδίον μου.'
+88:10:7	alternate	337043	cap	'Παιδίον'	'παιδίον'	mid-sentence
+88:10:7	alternate	337045	cap	'καὶ'	'Καὶ'	sentence-initial after new '.'
+88:10:7	alternate	337040	cap	'Πλάνα'	'πλάνα'	mid-phrase once the misplaced '!' removed
+88:10:7	alternate	337061	mark dropped	'.' on 'καὶ'	''	conjunction cannot end a sentence; 'ὅτε' rejoins the flow
+88:10:7	alternate	337062	cap	'Ὅτε'	'ὅτε'	mid-flow
+2:22:23	main	45967	mark dropped	'·' on 'αἱ'	''	article split from γυναῖκες
+2:25:33	main	47761	mark dropped	'.' on 'τοῖς'	''	preposition split from ἓξ καλαμίσκοις
+2:25:33	main	47762	cap	'Ἓξ'	'ἓξ'	mid-sentence
+5:31:29	main	122681	mark dropped	'·' on 'ὑμῖν'	''	splits verb συναντήσεται from subject τὰ κακά
+10:19:40	main	208448	mark dropped	'.' on 'ὁ'	''	article split from βασιλεύς (EN 'Then the king kissed Berzelli.]')
+10:19:40	main	208449	cap	'Βασιλεὺς'	'βασιλεὺς'	mid-sentence
+16:7:69	main	307587	mark dropped	'.' on 'ἑπτακόσιοι'	''	splits the numeral 6,720 ('ἑπτακόσιοι εἴκοσι')
+16:7:69	main	307588	cap	'Εἴκοσι'	'εἴκοσι'	mid-numeral
+18:16:13	main	444630	mark dropped	'.' on 'εἰς'	''	preposition split from τὴν γῆν ('poured out on the ground')
+18:16:13	main	444631	cap	'Τὴν'	'τὴν'	mid-sentence
+18:16:14	main	444642	mark dropped	',' on 'πρός'	''	preposition split from με ('rushed at me')
+18:40:23	main	452098	mark dropped	';' on 'οὐ'	''	splits negation from μὴ αἰσθήσει
+18:40:23	main	452103	mark dropped	';' on 'προσκρούσει'	''	splits verb from subject ὁ Ιορδάνης
+18:40:23	main	452104	cap	'Ὁ'	'ὁ'	mid-sentence
+18:40:23	main	452099	cap	'Μὴ'	'μὴ'	mid-sentence
+91:1:9	main	417667	mark dropped	'·' on 'μαχαίρῃ'	''	splits μαχαίρῃ from postpositive μου
+33:1:10	main	487700	mark dropped	'·' on 'κατὰ'	''	preposition split from γέλωτα
+6:9:13	main	129337	mark dropped	';' on 'τὰ'	''	article split from ἱμάτια
+6:9:13	main	129338	cap	'Ἱμάτια'	'ἱμάτια'	mid-sentence
+24:30:31	main	550794	mark dropped	';' on 'πόλιν'	''	splits πόλιν ἐμήν (EN 'my city?')
+24:30:31	main	550795	mark+cap	'' on 'Ἐμήν'	';' on 'ἐμήν'	EN '?' lands on the possessive-final ἐμήν
+24:30:31	main	550796	cap	'κώμην'	'Κώμην'	sentence-initial after new ';'
+24:30:31	main	550797	mark	',' on 'ἠγάπησαν'	'.'	EN 'They loved a village.]' verse-final full stop
+88:10:6	alternate	337004	mark dropped	'.' on 'καὶ'	''	conjunction cannot end a sentence
+88:12:17	alternate	338182	mark dropped	'.' on 'τὸν'	''	article splits from θεόν; true boundary already placed
+88:12:17	alternate	338181	corrected mark	''	'.'	on ὑμῖν ('Peace will be yours.'); φοβεῖσθε '.' (w338179) kept
+88:12:17	alternate	338183	cap	'Θεὸν'	'θεὸν'	mid-sentence
+27:4:9	alternate	615123	mark dropped	',' on 'τὴν'	''	article split from ὅρασιν
+27:4:9	alternate	615124	cap	'Ὂρασιν'	'ὅρασιν'	mid-sentence
+90:7:0	main	480353	mark restored	''	'.'	tail-1 clear-placed had collapsed the two-line title; EN has two spans ('Of Solomon.]' / 'Of turning back.]'); sibling titles keep the pattern
+20:4:21	main	423085	cap	'Αἱ'	'αἱ'	cap follow-up missed: mid-sentence after the MOVE verdict that relocated the dot from σε to σου (EN 'so that your springs may not fail you.]')

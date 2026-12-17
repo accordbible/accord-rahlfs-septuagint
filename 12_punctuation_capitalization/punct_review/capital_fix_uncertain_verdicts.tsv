@@ -1,0 +1,8 @@
+Book	Chapter	Verse	WordID	GreekWord	Lexeme	PrevPunctOld	PrevPunctNew	Decision	Basis
+77	8	71	296987	κύριε	κύριος	.	,	keep capital	divine vocative Κύριε opening a prayer; κύριε after , capitalised ~61% in source build; divine-referent rule
+80	6	19	320390	κύριε	κύριος	.	,	keep capital	divine vocative Κύριε opening a prayer; same basis
+80	9	2	322334	κύριε	κύριος	.	,	keep capital	divine vocative Κύριε opening a prayer; same basis
+83	2	2	370275	κύριε	κύριος	.	,	keep capital	divine vocative Κύριε opening a prayer; same basis
+91	14	12	421532	θεὲ	θεός	.		keep capital	vocative Θεὲ in continuous address; θεὲ after no-mark capitalised 5/5 in source build
+91	14	13	421535	κύριε	κύριος	.		keep capital	Κύριε parallel to Θεὲ of the preceding verse within the same address
+89	9	1	455677	θεὲ	θεός	.		keep capital	vocative Θεὲ opening a prayer; θεὲ after no-mark capitalised 5/5 in source build
