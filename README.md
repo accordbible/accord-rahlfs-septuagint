@@ -158,7 +158,7 @@ licensed under a
 Based on a work at
 [http://ccat.sas.upenn.edu/gopher/text/religion/biblical/lxxmorph/](http://ccat.sas.upenn.edu/gopher/text/religion/biblical/lxxmorph/).
 Permissions beyond the scope of this license may be available at
-[https://github.com/accordbible/greek-septuagint5](https://github.com/accordbible/greek-septuagint).
+[https://github.com/accordbible/greek-septuagint](https://github.com/accordbible/greek-septuagint).
 
 **AccordBible compatibility:** the
 [AccordBible](https://accordbible.org) project
