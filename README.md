@@ -151,18 +151,14 @@ One table, 623,693 rows, 39 columns — the single source behind all ARLXX editi
 
 ## License
 
-The base project [LXX-Rahlfs-1935](https://github.com/eliranwong/LXX-Rahlfs-1935)
-is released under the following license, which applies to the datasets in this
-extended project as well:
-
-<span property="dct:title">LXX-Rahlfs-1935</span> (a Dataset) by
-[Copyright 2017 Eliran Wong](https://github.com/eliranwong/LXX-Rahlfs-1935) is
+<span property="dct:title">Accord-Rahlfs-LXX</span> by
+[Copyright 2026 Eliran Wong](https://github.com/accordbible/greek-septuagint) is
 licensed under a
 [Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License](http://creativecommons.org/licenses/by-nc-sa/4.0/).
 Based on a work at
 [http://ccat.sas.upenn.edu/gopher/text/religion/biblical/lxxmorph/](http://ccat.sas.upenn.edu/gopher/text/religion/biblical/lxxmorph/).
 Permissions beyond the scope of this license may be available at
-[https://github.com/eliranwong/LXX-Rahlfs-1935](https://github.com/eliranwong/LXX-Rahlfs-1935).
+[https://github.com/accordbible/greek-septuagint5](https://github.com/accordbible/greek-septuagint).
 
 **AccordBible compatibility:** the
 [AccordBible](https://accordbible.org) project
